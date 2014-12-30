@@ -5,7 +5,7 @@ I have created this
 to improve [quicksort](http://algs4.cs.princeton.edu/23quicksort/)
 written in java 
 by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/).  
-You can download this project, or create a working directory.  
+Download this project first.  
 
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
