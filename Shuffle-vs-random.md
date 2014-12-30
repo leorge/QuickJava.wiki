@@ -13,7 +13,8 @@ Compile it.
 Ignore warnings.
 But, if errors are encountered then
 [download and unjar a library](https://github.com/leorge/QuickJava/wiki).  
-Confirm behavior.  
+Confirm behavior with
+[random data](https://github.com/leorge/QuickJava/blob/master/random.awk).  
 
     $ ./random.awk | java -cp :. Quick3way
     2
