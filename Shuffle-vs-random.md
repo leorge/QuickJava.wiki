@@ -66,3 +66,4 @@ Compare them.
 
     Quick3way sec. = 1.715
     QuickRnd sec. = 1.168
+QuickRnd is faster than Quick3way.
