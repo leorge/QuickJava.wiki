@@ -3,8 +3,7 @@ Welcome to the QuickJava wiki!
 I have created this project to improve
 [quicksort](http://algs4.cs.princeton.edu/23quicksort/)
 written in java 
-by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
-in [princeton university](http://www.princeton.edu/main/).  
+by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/).  
 Download this project first.  
 
     $ git clone https://github.com/leorge/QuickJava
