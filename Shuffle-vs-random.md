@@ -1,4 +1,4 @@
-I think StdRandom.shuffle is expensive because of O(N).
+I think [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html).shuffle is expensive because of O(N).
 It calls StdRandom.Uniform N times.
 I suggest to select a random pivot until recursive depth is reached to 5.
 Thus, StdRandom.uniform is called 31 (=1+2+4+8+16) times.  
@@ -10,11 +10,19 @@ Confirm "shuffle" in [Quick3way.java](http://algs4.cs.princeton.edu/23quicksort/
 Compile it.  
 
     $ javac Quick3way.java
-If errors are encountered then
+Ignore warnings.
+But, if errors are encountered then
 [download and unjar a library](https://github.com/leorge/QuickJava/wiki).  
 Confirm behavior.  
 
     $ ./random.awk | java -cp :. Quick3way
+    2
+    2
+    3
+    5
+    5
+    6
+    6
 Patch the source code
 with [Quick3way.diff](https://github.com/leorge/QuickJava/blob/master/Quick3way.diff)
 to output elapsed time.  
@@ -30,10 +38,10 @@ Patch the source code
 with [QuickRnd.diff](https://github.com/leorge/QuickJava/blob/master/QuickRnd.diff)  
 
     $ patch QuickRnd.java QuickRnd.diff
-The following code is a pivot selection.  
+The following code is a pivot selection.
+Pivot is a random or middle element.  
 
     Comparable v = a[lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) >> 1))];
-Pivot is a random element or middle element.  
 Compile and launch it.  
 
     $ javac QuickRnd.java
