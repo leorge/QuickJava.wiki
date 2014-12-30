@@ -1,5 +1,9 @@
 Welcome to the QuickJava wiki!
 
+I have improved [quicksort](http://algs4.cs.princeton.edu/23quicksort/)
+written in java 
+by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
+in [princeton university](http://www.princeton.edu/main/).  
 Download this first.  
 
     $ git clone https://github.com/leorge/QuickJava
