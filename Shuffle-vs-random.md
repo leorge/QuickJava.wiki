@@ -16,6 +16,7 @@ But, if errors are encountered then
 Confirm behavior with
 [random data](https://github.com/leorge/QuickJava/blob/master/random.awk).  
 
+    $ chmod +x random.awk
     $ ./random.awk | java -cp :. Quick3way
     2
     2
