@@ -3,7 +3,7 @@ It calls StdRandom.Uniform N times.
 I suggest to select a random pivot until recursive depth is reached to 5.
 Thus, StdRandom.uniform is called up to 31 (=1+2+4+8+16) times.  
 
-Confirm "shuffle" in [Quick3way.java](http://algs4.cs.princeton.edu/23quicksort/Quick3way.java).  
+Confirm "shuffle" in [Quick3way.java](http://algs4.cs.princeton.edu/23quicksort/Quick3way.java.html).  
 
     $ grep -n shuffle Quick3way.java
     44:        StdRandom.shuffle(a);
