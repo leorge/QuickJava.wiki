@@ -72,4 +72,5 @@ Compare them.
 
     Quick3way sec. = 1.715
     QuickRnd sec. = 1.168
-QuickRnd is faster than Quick3way.
+QuickRnd is faster than Quick3way.  
+Next is "[Swap vs hole](https://github.com/leorge/QuickJava/wiki/Swap-vs-hole)" page.
