@@ -1,4 +1,8 @@
-I think [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html).shuffle is expensive because of O(N).
+[Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
+said shuffling works good in lecture of
+[quicksort](http://algs4.cs.princeton.edu/23quicksort/).
+But, I think [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html)
+.shuffle is expensive because of O(N).
 It calls StdRandom.Uniform N times.
 I suggest to select a random pivot until recursive depth is reached to 5.
 Thus, StdRandom.uniform is called up to 31 (=1+2+4+8+16) times.  
