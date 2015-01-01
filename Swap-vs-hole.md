@@ -34,33 +34,34 @@ And watch continuous equal elements to exclude partitioning.
     }
 The following procedure make the code from
 [QuickRnd.java](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random).
-with [QuickRnd2.diff](https://github.com/leorge/QuickJava/blob/master/QuickRnd2.diff).  
+with [QuickHole.diff](https://github.com/leorge/QuickJava/blob/master/QuickHole.diff).  
 
-    $ sed s/Rnd/Rnd2/g QuickRnd.java > QuickRnd2.java
-    $ patch QuickRnd2.java QuickRnd2.diff
-    $ ./random.awk | java -cp :. QuickRnd2
-    QuickRnd2 sec. = 0.011
+    $ sed s/Rnd/Rnd2/g QuickRnd.java > QuickHole.java
+    $ patch QuickHole.java QuickHole.diff
+    $ ./random.awk | java -cp :. QuickHole
+    QuickHole sec. = 0.011
 Compare them.  
 
     $ for N in 100000 200000 500000 1000000 2000000 5000000; do
     > ./random.awk $N | tee tmp$$ |
-    > java -cp :. QuickRnd; java -cp :. QuickRnd2 < tmp$$; echo ""; done
+    > java -cp :. QuickRnd; java -cp :. QuickHole < tmp$$; echo ""; done
     QuickRnd sec. = 0.118
-    QuickRnd2 sec. = 0.217
+    QuickHole sec. = 0.217
 
     QuickRnd sec. = 0.202
-    QuickRnd2 sec. = 0.253
+    QuickHole sec. = 0.253
 
     QuickRnd sec. = 0.512
-    QuickRnd2 sec. = 0.549
+    QuickHole sec. = 0.549
 
     QuickRnd sec. = 1.095
-    QuickRnd2 sec. = 1.005
+    QuickHole sec. = 1.005
 
     QuickRnd sec. = 2.607
-    QuickRnd2 sec. = 2.317
+    QuickHole sec. = 2.317
 
     QuickRnd sec. = 7.079
-    QuickRnd2 sec. = 6.509
-If N >= 1,000,000 then Hole is faster than Swaps.
-But I wonder why Swaps is faster while N < 1,000,000.
+    QuickHole sec. = 6.509
+If N >= 1,000,000 then QuickHole is faster than QuickRnd.
+I guess that QuickHole is more efficient than QuicRnd.
+But I wonder why QuickRnd is faster while N < 1,000,000.
