@@ -15,4 +15,4 @@ Download stdlib.jar and unjar it.
     $ wget http://introcs.cs.princeton.edu/java/stdlib/stdlib.jar
     $ jar xf stdlib.jar
 
-Goto [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random).
+Open a page "[Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)".
