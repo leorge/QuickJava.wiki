@@ -4,34 +4,34 @@ I suggest to move greater or equal element and less element alternatively.
 The behavior is like to positive hole in the electric current.
 And watch continuous equal elements to exclude partitioning.  
 
-        private static void sort(Comparable[] a, int lo, int hi, int depth) { 
-            if (hi <= lo) return;
-            int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) / 2));
-            Comparable v = a[j];	// Save a pivot
-            a[j] = a[hi];			// dig a hole
-            int	hole = hi;
-            j = hi - 1;
-            int	k = -1;	// to exclude continuous equl elements from partitioning
-            for (int i = lo; i < hole; i++) {
-            	if (a[i].compareTo(v) >= 0) {
-            		a[hole] = a[i];
-            		hole = i;	// move a hole
-            		for (; j > hole; j--) {	// asymmetric serach
-                		int	sign = a[j].compareTo(v);
-                		if (sign < 0) {
-                			a[hole] = a[j];
-                			hole = j;
-                			k = -1;		// reset
-                		}
-                		else if (sign > 0) k = -1;	// reset
-                		else if (k < 0) k = j;		// start equal element
-            		}
-            	}
+    private static void sort(Comparable[] a, int lo, int hi, int depth) { 
+        if (hi <= lo) return;
+        int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) / 2));
+        Comparable v = a[j];	// Save a pivot
+        a[j] = a[hi];			// dig a hole
+        int	hole = hi;
+        j = hi - 1;
+        int k = -1;	// to exclude continuous equl elements from partitioning
+        for (int i = lo; i < hole; i++) {
+            if (a[i].compareTo(v) >= 0) {
+                a[hole] = a[i];
+                hole = i;	// move a hole
+                for (; j > hole; j--) {	// asymmetric serach
+                    int    sign = a[j].compareTo(v);
+                    if (sign < 0) {
+                        a[hole] = a[j];
+                        hole = j;
+                        k = -1;		// reset
+                    }
+                    else if (sign > 0) k = -1;	// reset
+                    else if (k < 0) k = j;		// start equal element
+                }
             }
-            a[hole] = v;	// burry the hole
-            sort(a, lo, hole - 1, depth);
-            sort(a, (k < 0 ? hole : k) + 1, hi, depth);
         }
+        a[hole] = v;	// burry the hole
+        sort(a, lo, hole - 1, depth);
+        sort(a, (k < 0 ? hole : k) + 1, hi, depth);
+    }
 The following procedure make the code from
 [QuickRnd.java](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random).
 with [QuickRnd2.diff](https://github.com/leorge/QuickJava/blob/master/QuickRnd2.diff).  
