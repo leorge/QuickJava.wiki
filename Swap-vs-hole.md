@@ -38,6 +38,7 @@ with [QuickHole.diff](https://github.com/leorge/QuickJava/blob/master/QuickHole.
 
     $ sed s/Rnd/Rnd2/g QuickRnd.java > QuickHole.java
     $ patch QuickHole.java QuickHole.diff
+    $ javac QuickHole.java
     $ ./random.awk | java -cp :. QuickHole
     QuickHole sec. = 0.011
 Compare them.  
