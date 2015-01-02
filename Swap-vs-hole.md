@@ -36,7 +36,7 @@ The following procedure make the code from
 [QuickRnd.java](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random).
 with [QuickHole.diff](https://github.com/leorge/QuickJava/blob/master/QuickHole.diff).  
 
-    $ sed s/Rnd/Rnd2/g QuickRnd.java > QuickHole.java
+    $ sed s/Rnd/Hole/g QuickRnd.java > QuickHole.java
     $ patch QuickHole.java QuickHole.diff
     $ javac QuickHole.java
     $ ./random.awk | java -cp :. QuickHole
