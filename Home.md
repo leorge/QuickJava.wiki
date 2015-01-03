@@ -9,6 +9,8 @@ Download this project first.
 
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
+You can also click **<>** button in the right tab of this page to view files,
+and click **Download ZIP** button.  
 
 Download stdlib.jar and unjar it.  
 
