@@ -9,6 +9,7 @@ And watch continuous equal elements to exclude partitioning.
         int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) / 2));
         Comparable v = a[j];	// Save a pivot
         a[j] = a[hi];			// dig a hole
+
         int	hole = hi;
         j = hi - 1;
         int k = -1;	// to exclude continuous equl elements from partitioning
@@ -68,4 +69,5 @@ I guess that QuickHole is more efficient than QuicRnd.
 But I wonder why QuickRnd is faster while N < 1,000,000.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)
+[Prev] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
+[Next] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)
