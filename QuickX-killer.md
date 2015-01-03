@@ -37,6 +37,7 @@ Test random data.
     QuickX sec. = 0.098
     QuickX sec. = 0.105
     QuickX sec. = 0.107
+This means that KillQuickX.pl generates bad data for QuickX.  
 Confirm error statement.
 
     $ grep -n sort.a QuickX.java 
@@ -79,7 +80,7 @@ Confirm the behavior by
     insertion sort (60 59 58)
     insertion sort (64 63 62)
     01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64
-The following code selects a pivot if N > 40.  
+The following code selects a pivot if N > 40 in QuickX.java.  
 
     // use Tukey ninther as partitioning element
     else  {
