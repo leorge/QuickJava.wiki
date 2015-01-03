@@ -9,7 +9,8 @@ Download this project first.
 
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
-You can also click **<>** button in the right tab of this page to view files,
+If you have not installed **git** command,
+click **<>** button in the right tab of this page to view files,
 and click **Download ZIP** button.  
 
 Download stdlib.jar and unjar it.  
@@ -17,5 +18,5 @@ Download stdlib.jar and unjar it.
     $ wget http://introcs.cs.princeton.edu/java/stdlib/stdlib.jar
     $ jar xf stdlib.jar
 
-Open a page "[Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)"
-first.
+***
+[Next] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)
