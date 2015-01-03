@@ -1,4 +1,4 @@
-In conventional quicksort uses swaps to exchange 2 elements by 3 copies.
+Conventional quicksort uses swaps to exchange 2 elements by 3 copies.
 But I think it is a waste of time.
 I suggest to move greater or equal element and less element alternatively.
 The behavior is like to positive hole in the electric current.
