@@ -65,4 +65,7 @@ Compare them.
     QuickHole sec. = 6.509
 If N >= 1,000,000 then QuickHole is faster than QuickRnd.
 I guess that QuickHole is more efficient than QuicRnd.
-But I wonder why QuickRnd is faster while N < 1,000,000.
+But I wonder why QuickRnd is faster while N < 1,000,000.  
+***
+[Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
+[Prev] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)
