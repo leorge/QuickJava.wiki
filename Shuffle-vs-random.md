@@ -1,5 +1,5 @@
 [Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
-said shuffling works good in lecture of
+said shuffling works good in a lecture of
 [quicksort](http://algs4.cs.princeton.edu/23quicksort/).
 But, I think [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html)
 .shuffle is expensive because of O(N).
