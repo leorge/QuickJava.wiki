@@ -10,9 +10,12 @@ Download this project first.
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
 If you have not installed **git** command,
-click **<>** button in the right tab of this page,
-and click **Download ZIP** button.  
+click **<>** button in the right tab in this page,
+and click **Download ZIP** button.
+However I recommend to install git,
+because it is easy to update files by following command.  
 
+    $ git pull
 Download stdlib.jar and unjar it.  
 
     $ wget http://introcs.cs.princeton.edu/java/stdlib/stdlib.jar
