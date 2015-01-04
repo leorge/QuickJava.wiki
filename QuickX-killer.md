@@ -100,4 +100,4 @@ So, QuickX divides array to n-4, 1 and 3 elements.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Swap vs hole](https://github.com/leorge/QuickJava/wiki/Swap-vs-hole)  
-[Next] : [Select median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Select-median-of-Log2(N))
+[Next] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
