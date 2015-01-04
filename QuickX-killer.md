@@ -18,7 +18,8 @@ Patch to output elapsed time.
     QuickX sec. = 0.05
 Test with killer data.  
 
-    $ for N in 10000 20000 30000 40000; do ./KillQuickX.pl $N | java -cp :. QuickX ; done
+    $ for N in 10000 20000 30000 40000; do
+    > ./KillQuickX.pl $N | java -cp :. QuickX ; done
     QuickX sec. = 0.15
     QuickX sec. = 0.439
     QuickX sec. = 0.814
@@ -32,7 +33,8 @@ Test with killer data.
 **Crashed!**
 Test with random data.  
 
-    $ for N in 10000 20000 30000 40000; do ./random.awk $N | java -cp :. QuickX ; done
+    $ for N in 10000 20000 30000 40000; do
+    > ./random.awk $N | java -cp :. QuickX ; done
     QuickX sec. = 0.046
     QuickX sec. = 0.098
     QuickX sec. = 0.105
