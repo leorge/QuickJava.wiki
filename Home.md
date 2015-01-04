@@ -20,6 +20,8 @@ Download stdlib.jar and unjar it.
 
     $ wget http://introcs.cs.princeton.edu/java/stdlib/stdlib.jar
     $ jar xf stdlib.jar
-This project is based on my another project [qmisort](https://github.com/leorge/qmisort).
+This project is based on my another project
+[qmisort](https://github.com/leorge/qmisort)
+with C language.
 ***
 [Next] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)
