@@ -47,7 +47,7 @@ Confirm error statement.
     91:        sort(a, lo, j);
     92:        sort(a, i, hi);
     157:        QuickX.sort(a);
-This mean that depth of recursive call has exceeded limit of stack.
+This mean that depth of recursive call has exceeded limit of stack.  
 Confirm the behavior by
 [QuickX.pl](https://github.com/leorge/QuickJava/blob/master/QuickX.pl).  
 
