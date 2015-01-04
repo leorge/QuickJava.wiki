@@ -16,7 +16,7 @@ Patch to output elapsed time.
     $ javac -cp :. QuickX.java
     $ ./random.awk 10000 | java -cp :. QuickX
     QuickX sec. = 0.05
-Test killer data.  
+Test with killer data.  
 
     $ for N in 10000 20000 30000 40000; do ./KillQuickX.pl $N | java -cp :. QuickX ; done
     QuickX sec. = 0.15
@@ -30,7 +30,7 @@ Test killer data.
                         :
                         :
 **Crashed!**
-Test random data.  
+Test with random data.  
 
     $ for N in 10000 20000 30000 40000; do ./random.awk $N | java -cp :. QuickX ; done
     QuickX sec. = 0.046
