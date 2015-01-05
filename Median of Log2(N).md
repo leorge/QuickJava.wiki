@@ -34,7 +34,7 @@ Compare to QuickX written by Robert Sedgewick Kevin Wayne.
     QuickLog2 sec. = 4.238
 QuickLog2 is faster than QuickX.
 QuickX use insertion sort when N <= CUTOFF(=40).
-Therefore hybrid sorting will be faster.  
+Therefore hybrid sorting will be more faster.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)
