@@ -52,12 +52,12 @@ Confirm the behavior by
 [QuickX.pl](https://github.com/leorge/QuickJava/blob/master/QuickX.pl).  
 
     $ ./KillQuickX.pl 64 | xargs ./QuickX.pl
-    pivot 61 is at 63 in (62,..,63,..,64,..,58,53,08,61) N = 64
-    pivot 57 is at 59 in (58,..,59,..,60,..,54,50,55,57) N = 60
-    pivot 53 is at 55 in (54,..,55,..,56,..,50,46,01,53) N = 56
-    pivot 49 is at 51 in (50,..,51,..,52,..,46,38,47,49) N = 52
-    pivot 45 is at 47 in (46,..,47,..,48,..,42,38,02,45) N = 48
-    pivot 41 is at 43 in (42,..,43,..,44,..,40,38,03,41) N = 44
+    pivot 61 is at 63 in (62,..,63,......,64,..,58,53,08,61) N = 64
+    pivot 57 is at 59 in (58,..,59,......,60,..,54,50,55,57) N = 60
+    pivot 53 is at 55 in (54,..,55,......,56,..,50,46,01,53) N = 56
+    pivot 49 is at 51 in (50,..,51,......,52,..,46,38,47,49) N = 52
+    pivot 45 is at 47 in (46,..,47,......,48,..,42,38,02,45) N = 48
+    pivot 41 is at 43 in (42,..,43,......,44,..,40,38,03,41) N = 44
     pivot 39 is at 39 in (40,..,19,..,39) N = 40
     pivot 37 is at 37 in (38,..,18,..,37) N = 38
     pivot 35 is at 35 in (36,..,17,..,35) N = 36
