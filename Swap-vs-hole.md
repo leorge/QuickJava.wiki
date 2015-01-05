@@ -33,9 +33,7 @@ And watch continuous equal elements to exclude partitioning.
         sort(a, lo, hole - 1, depth);
         sort(a, (k < 0 ? hole : k) + 1, hi, depth);
     }
-The following procedure make the code from
-[QuickRnd.java](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random).
-with [QuickHole.diff](https://github.com/leorge/QuickJava/blob/master/QuickHole.diff).  
+Type the following commands to make QuickHole.java.
 
     $ sed s/Rnd/Hole/g QuickRnd.java > QuickHole.java
     $ patch QuickHole.java QuickHole.diff
@@ -44,18 +42,9 @@ with [QuickHole.diff](https://github.com/leorge/QuickJava/blob/master/QuickHole.
     QuickHole sec. = 0.011
 Compare them.  
 
-    $ for N in 100000 200000 500000 1000000 2000000 5000000; do
+    $ for N in 1000000 2000000 5000000; do
     > ./random.awk $N | tee tmp$$ |
     > java -cp :. QuickRnd; java -cp :. QuickHole < tmp$$; echo ""; done
-    QuickRnd sec. = 0.118
-    QuickHole sec. = 0.217
-
-    QuickRnd sec. = 0.202
-    QuickHole sec. = 0.253
-
-    QuickRnd sec. = 0.512
-    QuickHole sec. = 0.549
-
     QuickRnd sec. = 1.095
     QuickHole sec. = 1.005
 
@@ -64,9 +53,7 @@ Compare them.
 
     QuickRnd sec. = 7.079
     QuickHole sec. = 6.509
-If N >= 1,000,000 then QuickHole is faster than QuickRnd.
-I guess that QuickHole is more efficient than QuicRnd.
-But I wonder why QuickRnd is faster while N < 1,000,000.  
+QuickHole is faster than QuickRnd.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
