@@ -1,7 +1,7 @@
 *[Writing now...]*  
 [Merge.java](http://algs4.cs.princeton.edu/22mergesort/Merge.java)
 copies partial array many times
-written by Robert Sedgewick and Kevin Wayne.  
+written by Robert Sedgewick and Kevin Wayne.
 I suggest to use copied array and original array alternatively.
 I named it **Double Array Merge Sort**.  
 Type following commands to make MergeWary.java
