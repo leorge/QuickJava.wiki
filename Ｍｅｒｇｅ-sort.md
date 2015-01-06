@@ -9,6 +9,7 @@ with [MergeWary.diff](https://github.com/leorge/QuickJava/blob/master/MergeWary.
 
     $ wget http://algs4.cs.princeton.edu/22mergesort/Merge.java
     $ patch Merge.java Merge.diff    # to output elapsed time
+    $ javac Merge.java
     $ sed s/Merge/MergeWary/g Merge.java > MergeWary.java
     $ patch MergeWary.java MergeWary.diff
     $ javac MergeWary.java
