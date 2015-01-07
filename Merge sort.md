@@ -9,8 +9,7 @@ with [MergeWary.diff](https://github.com/leorge/QuickJava/blob/master/MergeWary.
 
     $ wget http://algs4.cs.princeton.edu/22mergesort/Merge.java
     $ patch Merge.java Merge.diff    # to output elapsed time
-    $ javac Merge.java
-    $ sed s/Merge/MergeWary/g Merge.java > MergeWary.java
+    $ javac Merge.java s/Merge/MergeWary/g Merge.java > MergeWary.java
     $ patch MergeWary.java MergeWary.diff
     $ javac MergeWary.java
 And I have also completed **Index mergesort** in Merge.java.  
@@ -44,7 +43,7 @@ Compare them.
     MergeWidx sec. = 15.089
 Double array merge sort is faster than origitnal merge sort.
 However, Double index merge sort is slower than them.
-I guess that indirect access **`a[index[i]]`** is expensive.
+I guess **`a[index[i]]`** is expensive.
 Therefore I give up to use
 [nibble insertion sort](https://github.com/leorge/qmisort/wiki/Insertion-sort).
 ***
