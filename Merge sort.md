@@ -41,7 +41,7 @@ Compare them.
     MergeWary sec. = 12.352
     MergeWidx sec. = 15.089
 Double array merge sort is faster than origitnal merge sort.
-But Double index merge sort is slower than them.
+However, Double index merge sort is slower than them.
 I guess that indirect access **`a[index[i]]`** is expensive.
 Therefore I give up to use
 [nibble insertion sort](https://github.com/leorge/qmisort/wiki/Insertion-sort).
