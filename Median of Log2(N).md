@@ -1,7 +1,6 @@
-[Writing now...]  
 I suggest to select a median of random log2(N) elements as a pivot while N is big.  
 
-    if (N < CUTOFF) j = lo + (hi - lo) / 2;     // middle element
+    if (N <= CUTOFF) j = lo + (hi - lo) / 2;     // middle element
     else {
         int L = ((int)(Math.log(N) / Log2) - 1) | 1;    // odd(log2(N))
         int[] index = new int[L];
@@ -33,8 +32,8 @@ Compare to QuickX written by Robert Sedgewick Kevin Wayne.
     QuickX sec. = 4.983
     QuickLog2 sec. = 4.238
 QuickLog2 may be faster than QuickX.
-QuickX use insertion sort when N is less than CUTOFF(=40).
-Therefore hybrid sorting will be more faster.  
+QuickX use insertion sort when N<=CUTOFF(=40).
+Therefore hybrid sorting of QuickLog2 will be faster.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
