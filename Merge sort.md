@@ -41,7 +41,7 @@ Compare them.
     Merge sec. = 12.821
     MergeWary sec. = 12.352
     MergeWidx sec. = 15.089
-Double array merge sort is faster than origitnal merge sort.
+Speed of Double array merge sort and origitnal merge sort are nearly equal.
 However, Double index merge sort is slower than them.
 I guess **`a[index[i]]`** is expensive.
 Therefore I give up to use
