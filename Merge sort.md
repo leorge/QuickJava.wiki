@@ -19,6 +19,8 @@ Type following commands to make MergeWidx.java.
     $ sed s/Wary/Widx/g MergeWary.java > MergeWidx.java
     $ patch MergeWidx.java MergeWidx.diff
     $ javac MergeWidx.java
+MergeWidx.java use 2 index alternatively.
+So, I named this **Double Index Merge Sort**.  
 Compare them.  
 
     $ for N in 2000000 4000000 8000000; do echo "N = " $N
