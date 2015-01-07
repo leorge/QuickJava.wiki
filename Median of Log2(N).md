@@ -32,7 +32,7 @@ Compare to QuickX written by Robert Sedgewick Kevin Wayne.
     5000000
     QuickX sec. = 4.983
     QuickLog2 sec. = 4.238
-QuickLog2 is faster than QuickX.
+QuickLog2 may be faster than QuickX.
 QuickX use insertion sort when N <= CUTOFF(=40).
 Therefore hybrid sorting will be more faster.  
 ***
