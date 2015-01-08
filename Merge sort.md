@@ -2,7 +2,7 @@
 copies partial array many times
 written by Robert Sedgewick and Kevin Wayne.
 I suggest to use copied array and original array alternatively.
-I have named it **Double Array Merge Sort**.  
+I named it **Double Array Merge Sort**.  
 Type following commands to make MergeWary.java
 with [MergeWary.diff](https://github.com/leorge/QuickJava/blob/master/MergeWary.diff).  
 
