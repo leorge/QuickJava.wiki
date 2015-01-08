@@ -33,7 +33,7 @@ The following code is the insertion sort.
 This is not fast algorithm,
 but MergeInsert is faster than MergeWary.
 Insertion sort is called when N<8.
-I guess this is a benefit of CPU cache.
+So, I guess this is a benefit of CPU cache.
 
 
 ***
