@@ -1,4 +1,3 @@
-*[Writing now...]*  
 [Merge.java](http://algs4.cs.princeton.edu/22mergesort/Merge.java)
 copies partial array many times
 written by Robert Sedgewick and Kevin Wayne.
