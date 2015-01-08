@@ -3,13 +3,14 @@
 copies partial array many times
 written by Robert Sedgewick and Kevin Wayne.
 I suggest to use copied array and original array alternatively.
-I named it **Double Array Merge Sort**.  
+I have named it **Double Array Merge Sort**.  
 Type following commands to make MergeWary.java
 with [MergeWary.diff](https://github.com/leorge/QuickJava/blob/master/MergeWary.diff).  
 
     $ wget http://algs4.cs.princeton.edu/22mergesort/Merge.java
     $ patch Merge.java Merge.diff    # to output elapsed time
-    $ javac Merge.java s/Merge/MergeWary/g Merge.java > MergeWary.java
+    $ javac Merge.java
+    $ sed s/Merge/MergeWary/g Merge.java > MergeWary.java
     $ patch MergeWary.java MergeWary.diff
     $ javac MergeWary.java
 And I have also completed **Index mergesort** in Merge.java.  
