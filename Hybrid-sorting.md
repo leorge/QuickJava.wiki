@@ -1,4 +1,3 @@
-[*Writing now*...]  
 I made a hybrid sorting of merge sort and insertion sort.  
 Type the following commands to make MergeInsert.java
 
