@@ -58,7 +58,7 @@ with 16GiB RAM and 9MiB cache.
 : Java library.  
 QuickMerge is not so fast as I expected.
 Arrays.sort is faster than Merge and QuickX.
-MergeInsert is the fastest.  
+But, MergeInsert is the fastest.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
