@@ -52,9 +52,9 @@ Hybrid sorting of quicksort, merge sort and insertion sort may be faster than
 merge and insertion sort.  
 Type the following commands to make QuickMerge.  
 
-    $ sed s/Log2/Merge/g QsortLog2.java > QsortMerge.java
-    $ patch QsortMerge.java QsortMerge.diff
-    $ javac QsortMerge
+    $ sed s/Log2/Merge/g QsortLog2.java > QuickMerge.java
+    $ patch QuickMerge.java QuickMerge.diff
+    $ javac QuickMerge
 The result is in the next page.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
