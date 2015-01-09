@@ -1,4 +1,4 @@
-I made a hybrid sorting of merge sort and insertion sort.  
+I have made a hybrid sorting of merge sort and insertion sort.  
 Type the following commands to make MergeInsert.java
 
     $ sed s/Wary/Insert/g MergeWary.java > MergeInsert.java
