@@ -1,4 +1,3 @@
-[**Writing now**]  
 The following inspection was carried out
 on a virtual console
 launched by Ctrl + Alt + F1~F5
