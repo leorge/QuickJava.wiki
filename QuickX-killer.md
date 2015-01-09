@@ -30,7 +30,7 @@ Test with killer data.
             at QuickX.sort(QuickX.java:91)
                         :
                         :
-**Crashed!**
+**Crashed!**  
 Test with random data.  
 
     $ for N in 10000 20000 30000 40000; do
