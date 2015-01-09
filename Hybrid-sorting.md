@@ -36,7 +36,7 @@ Insertion sort is called when N<8.
 So, I guess this is a benefit of CPU cache.  
 [QuickLog2](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
 is faster than MergeWary.
-The 
+The following result is copied from the page.  
 
     N = 2000000
     QuickX sec. = 1.643
@@ -49,8 +49,15 @@ The
     N = 8000000
     QuickX sec. = 7.614
     QuickLog2 sec. = 7.178
+Hybrid sorting of quicksort, merge sort and insertion sort may be faster than
+merge and insertion sort.  
+Type the following commands to make QuickMerge.  
 
+    $ sed s/Log2/Merge/g QsortLog2.java > QsortMerge.java
+    $ patch QsortMerge.java QsortMerge.diff
+    $ javac QsortMerge
+The result is in the next page.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Merge sort](https://github.com/leorge/QuickJava/wiki/Merge-sort)  
-[Next] : 
+[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
