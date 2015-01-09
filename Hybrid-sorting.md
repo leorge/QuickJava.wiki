@@ -33,8 +33,22 @@ The following code is the insertion sort.
 This is not fast algorithm,
 but MergeInsert is faster than MergeWary.
 Insertion sort is called when N<8.
-So, I guess this is a benefit of CPU cache.
+So, I guess this is a benefit of CPU cache.  
+[QuickLog2](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
+is faster than MergeWary.
+The 
 
+    N = 2000000
+    QuickX sec. = 1.643
+    QuickLog2 sec. = 1.521
+
+    N = 4000000
+    QuickX sec. = 3.528
+    QuickLog2 sec. = 3.264
+
+    N = 8000000
+    QuickX sec. = 7.614
+    QuickLog2 sec. = 7.178
 
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
