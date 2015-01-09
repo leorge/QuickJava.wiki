@@ -7,7 +7,7 @@ after reboot
 on ubuntu 14.04LTS
 with 16GiB RAM and 9MiB cache.  
 
-    $ ./inspect
+    $ ./inspect | tee result
     #!/bin/sh -v
     for N in 2000000 4000000 8000000; do  echo "N =" $N
         ./random.awk $N > tmp$$
