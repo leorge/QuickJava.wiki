@@ -17,20 +17,21 @@ Type the following command to make QuickLog2.java
 
 Compare to QuickX written by Robert Sedgewick Kevin Wayne.   
 
-    $ for N in 1000000 2000000 5000000; do echo $N
+    $ for N in 2000000 4000000 8000000; do echo "N =" $N
     > ./random.awk $N | tee tmp$$ | java -cp :. QuickX
-    > java -cp :. QuickLog2 < tmp$$ ; echo ""; done
-    1000000
-    QuickX sec. = 0.737
-    QuickLog2 sec. = 0.721
-    
-    2000000
-    QuickX sec. = 1.627
-    QuickLog2 sec. = 1.511
-    
-    5000000
-    QuickX sec. = 4.983
-    QuickLog2 sec. = 4.238
+    > java -cp :../sort/princeton/:. QuickLog2 < tmp$$
+    > echo "" ; done
+    N = 2000000
+    QuickX sec. = 1.643
+    QuickLog2 sec. = 1.521
+
+    N = 4000000
+    QuickX sec. = 3.528
+    QuickLog2 sec. = 3.264
+
+    N = 8000000
+    QuickX sec. = 7.614
+    QuickLog2 sec. = 7.178
 QuickLog2 may be faster than QuickX.
 QuickX use insertion sort when N<=CUTOFF(=40).
 Therefore hybrid sorting of QuickLog2 will be faster.  
