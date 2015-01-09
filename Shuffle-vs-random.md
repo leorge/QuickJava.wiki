@@ -55,23 +55,20 @@ Compile and launch it.
     QuickRnd sec. = 0.002
 Compare them.  
 
-    $ for N in 200000 400000 600000 800000 1000000; do
-    > ./random.awk $N | tee tmp$$ | java -cp :. Quick3way;
+    $ for N in 2000000 4000000 8000000; do echo "N =" $N
+    > ./random.awk $N | tee tmp$$ | java -cp :. Quick3way
     > java -cp :. QuickRnd < tmp$$; echo ""; done
-    Quick3way sec. = 0.346
-    QuickRnd sec. = 0.203
+    N = 2000000
+    Quick3way sec. = 4.309
+    QuickRnd sec. = 2.604
 
-    Quick3way sec. = 0.65
-    QuickRnd sec. = 0.419
+    N = 4000000
+    Quick3way sec. = 8.536
+    QuickRnd sec. = 7.318
 
-    Quick3way sec. = 0.998
-    QuickRnd sec. = 0.676
-
-    Quick3way sec. = 1.241
-    QuickRnd sec. = 0.891
-
-    Quick3way sec. = 1.715
-    QuickRnd sec. = 1.168
+    N = 8000000
+    Quick3way sec. = 22.988
+    QuickRnd sec. = 13.26
 QuickRnd is faster than Quick3way.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
