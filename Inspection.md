@@ -1,10 +1,11 @@
 The following inspection was carried out
 on a virtual console
-launched by Ctrl + Alt + F1~F5
+launched by Ctrl + Alt + F1~F6
 before GUI login
 after reboot
 on ubuntu 14.04LTS
-with 16GiB RAM and 9MiB cache.  
+with 16GiB RAM and 9MiB cache.
+Press Ctrl + Alt + F7 to return to GUI.  
 
     $ ./inspect | tee result
     #!/bin/sh -v
@@ -42,13 +43,13 @@ with 16GiB RAM and 9MiB cache.
     QuickMerge sec. = 5.347
     Arrays.sort sec. = 7.449
 [Merge](http://algs4.cs.princeton.edu/22mergesort/Merge.java)
-: Merge sort written by Robert Sedgewick and Kevin Wayne  
+: Merge sort of Robert  
 [MergeWary](https://github.com/leorge/QuickJava/wiki/Merge-sort)
 : Double array merge sort  
 [MergeInsert](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
 : Hybrid sorting of merge sort and insertion sort  
 [QuickX](http://algs4.cs.princeton.edu/23quicksort/QuickX.java)
-: Optimized quicksort written by Robert Sedgewick and Kevin Wayne  
+: Optimized quicksort of Robert Sedgewick  
 [QuickLog2](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
 : Quicksort pivot is median of Log2(N)  
 [QuickMerge](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
