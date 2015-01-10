@@ -49,4 +49,4 @@ Therefore I give up to use
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
-[Next] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
+[Next] : [MergeX](https://github.com/leorge/QuickJava/wiki/MergeX)
