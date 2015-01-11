@@ -38,4 +38,4 @@ Therefore hybrid sorting of QuickLog2 will be faster.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
-[Next] : [Inspection]https://github.com/leorge/QuickJava/wiki/Inspection)
+[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
