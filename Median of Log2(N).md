@@ -13,7 +13,8 @@ I suggest to select a median of random log2(N) elements as a pivot while N is bi
 Type the following command to make QuickLog2.java  
 
     $ sed s/Hole/Log2/g QuickHole.java > QuickLog2.java
-    $ patch QuickLog2.java QuickLog2.diff 
+    $ patch QuickLog2.java QuickLog2.diff
+    $ javac -cp :. QuickLog2.java
 
 Compare to QuickX of Robert Sedgewick and Kevin Wayne.   
 
