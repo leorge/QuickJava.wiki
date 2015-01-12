@@ -1,10 +1,12 @@
+[**Editing wiki pages...**]  
 Welcome to the QuickJava wiki!
 
 I have created this
 [project](https://github.com/leorge/QuickJava)
 to improve [quicksort](http://algs4.cs.princeton.edu/23quicksort/)
 written in java 
-by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/).  
+by [Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
+and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).  
 Download this project first.  
 
     $ git clone https://github.com/leorge/QuickJava
@@ -24,4 +26,5 @@ This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 with C language.
 ***
-[Next] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)
+[First] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
+[Last] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
