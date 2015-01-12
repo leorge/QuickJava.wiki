@@ -1,7 +1,6 @@
 [**Writing now...*]  
-QuickX is a hybrid sort with insertion sort.
-QuickInsert is also a hybrid sorting of QuickLog2 and Insertion sort.  
-Type the following command to make QuickInsert.  
+QuickInsert is hybrid sorting of quicksort and insertion sort like QuickX.
+Type the following commands to make QuickInsert.  
 
     $ sed s/Log2/Insert/g QuickLog2.java > QuickInsert.java
     $ patch QuickInsert.java QuickInsert.diff
