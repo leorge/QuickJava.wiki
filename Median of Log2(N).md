@@ -30,9 +30,7 @@ Compare to QuickX of Robert Sedgewick and Kevin Wayne.
     N = 8000000
     QuickX sec. = 7.614
     QuickLog2 sec. = 7.178
-QuickLog2 may be faster than QuickX.
-QuickX is a hybrid sort with insertion sort.
-QuickInsert is a hybrid sorting of QuickLog2 and Insertion sort.  
+QuickLog2 is a little faster than QuickX.    
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
