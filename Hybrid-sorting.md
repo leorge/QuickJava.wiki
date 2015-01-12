@@ -26,7 +26,8 @@ Compare them.
 esd is Estimated Standard Deviation.
 % is `100 * esd / mean`.
 This means that the insertion sort has no effect.  
-The following histogram left/(left+right) in elements of median of Log2(N) elements.
+The following table is histogram left/(left+right)
+in elements of qsort_log2 written in C.
 Left index is log2(n).
 
     qsort_log2()   0.0    0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9    1
@@ -55,7 +56,7 @@ Sorting algorithm is changed to merge sort
 when depth of recursion reached to 1/3
 in another project written in C.
 However, it is difficult in Java,
-because partial array cannot be passed to a method parameter.
+because partial array cannot be passed to a method.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
