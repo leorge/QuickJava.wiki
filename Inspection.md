@@ -1,48 +1,17 @@
 [**Editing now**]  
+There should be little number of the current processes for the accurate measurement.
 The following inspection was carried out
 on a virtual console
 launched by Ctrl + Alt + F1~F6
 before GUI login
-after reboot
+or after GUI logout
 on ubuntu 14.04LTS
 with 16GiB RAM, 9MiB cache and 8 core CPU.
 Press Ctrl + Alt + F7 to return to GUI.  
 
-    $ ./inspect | tee result
-    #!/bin/sh -v
-    for N in 2000000 4000000 8000000; do  echo "N =" $N
-        ./random.awk $N > tmp$$
-        for a in MergeX MergeZ  QuickX QuickLog2 QuickMerge StdSort; do
-            java -cp :. $a < tmp$$
-        done
-        echo ""
-    done
-    N = 2000000
-    Merge sec. = 1.776
-    MergeWary sec. = 1.78
-    MergeInsert sec. = 0.968
-    QuickX sec. = 1.609
-    QuickLog2 sec. = 1.517
-    QuickMerge sec. = 1.24
-    Arrays.sort sec. = 1.675
-    
-    N = 4000000
-    Merge sec. = 3.933
-    MergeWary sec. = 3.913
-    MergeInsert sec. = 2.032
-    QuickX sec. = 3.596
-    QuickLog2 sec. = 3.323
-    QuickMerge sec. = 2.597
-    Arrays.sort sec. = 3.477
-    
-    N = 8000000
-    Merge sec. = 8.5
-    MergeWary sec. = 8.587
-    MergeInsert sec. = 4.348
-    QuickX sec. = 7.808
-    QuickLog2 sec. = 7.172
-    QuickMerge sec. = 5.347
-    Arrays.sort sec. = 7.449
+    $ ./compare | tee result
+
+
 [Merge](http://algs4.cs.princeton.edu/22mergesort/Merge.java)
 : Merge sort of Robert  
 [MergeWary](https://github.com/leorge/QuickJava/wiki/Merge-sort)
