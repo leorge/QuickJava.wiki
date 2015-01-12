@@ -51,9 +51,11 @@ Left index is log2(n).
     18                                         3      2
     19                                         2      1
     20                                                       2
-When depth of recursion reached to 1/3,
-sorting algorithm is changed to merge sort in another project written in C.
-However, it is difficult in Java, because partial array cannot pass to a method parameter.
+Sorting algorithm is changed to merge sort
+when depth of recursion reached to 1/3
+in another project written in C.
+However, it is difficult in Java,
+because partial array cannot be passed to a method parameter.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
