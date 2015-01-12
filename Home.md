@@ -11,17 +11,18 @@ Download this project first.
 
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
-If you have not installed **git** command,
+If you have not installed **git**,
 click **<>** button in the right tab in this page,
 and click **Download ZIP** button.
 However I recommend to install git,
 because it is easy to update files by following command.  
 
     $ git pull
-Download stdlib.jar and unjar it.  
+Download from princeton university and
+[build](https://github.com/leorge/QuickJava/blob/master/build)
+all programs.  
 
-    $ wget http://introcs.cs.princeton.edu/java/stdlib/stdlib.jar
-    $ jar xf stdlib.jar
+    $ ./build
 This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 with C language.
