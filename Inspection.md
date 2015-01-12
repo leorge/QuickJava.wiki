@@ -5,7 +5,7 @@ launched by Ctrl + Alt + F1~F6
 before GUI login
 after reboot
 on ubuntu 14.04LTS
-with 16GiB RAM and 9MiB cache.
+with 16GiB RAM, 9MiB cache and 8 core CPU.
 Press Ctrl + Alt + F7 to return to GUI.  
 
     $ ./inspect | tee result
