@@ -26,8 +26,8 @@ Compare them.
 esd is Estimated Standard Deviation.
 % is `100 * esd / mean`.
 This means that the insertion sort has no effect.  
-The following table is histogram left/(left+right)
-in elements of qsort_log2 written in C.
+The following list is histogram of left/(left+right)
+in elements measured with qsort_log2() written in C.
 Left index is log2(n).
 
     qsort_log2()   0.0    0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9    1
