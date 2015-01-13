@@ -26,10 +26,10 @@ Compare QuickLog2 to QuickX.
     QuickLog2 sec. = 7.178
 QuickLog2 is a little faster than QuickX.  
 The following list is histogram of left/(left+right)
-in elements measured with qsort_log2() written in C
-of my another project.
+in elements written in C project.
 Left index is log2(n).  
 
+    While N > 8 pivot is median of Log2(N), else middle.
         0.0    0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9    1
     00  286765                                                                75591
     01  123104               32606         62702         33750                56801
@@ -52,6 +52,32 @@ Left index is log2(n).
     18                              3      2
     19                              2      1
     20                                            2
+Very sharp like an arrowhead.
+
+    pivot is median of 3.
+       0.0    0.1    0.2    0.3    0.4    0.5    0.6    0.7    0.8    0.9    1
+    01                      251512        800991        101977
+    02        4509   25592  80603  81670  157212 55097  28407  46282  2881
+    03        9124   15549  31954  39900  47327  36472  21396  21327  6588
+    04 469    5518   10726  14757  17034  19132  16864  13177  11423  5193   426
+    05 431    3482   5573   7217   7943   8881   7849   6776   5788   3489   385
+    06 382    1857   2746   3447   4079   4142   3956   3398   2792   1915   383
+    07 244    968    1373   1741   1929   2050   1959   1721   1360   1009   254
+    08 137    469    667    847    928    1048   1002   884    722    471    109
+    09 79     223    352    424    499    475    489    414    332    247    65
+    10 29     128    173    207    241    241    264    218    174    133    27
+    11 15     60     90     115    115    114    116    102    90     58     20
+    12 8      35     46     45     56     67     58     60     52     29     12
+    13 4      20     34     34     25     27     24     22     18     17     8
+    14        4      11     12     11     11     24     14     11     10     2
+    15        6      9      7      9      5      4      11     6      3      2
+    16        1      1      2      6      5      3      4      1      6
+    17                      3      3      1      2      1      1      1
+    18        1      4      1      1             1      1      1      2
+    19                                                  1
+    20                                           1      1
+    21               1
+Not sharp.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
