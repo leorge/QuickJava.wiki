@@ -81,4 +81,4 @@ Not sharp.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
-[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
+[Next] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
