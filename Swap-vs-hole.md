@@ -33,24 +33,18 @@ And watch continuous equal elements to exclude partitioning.
         sort(a, lo, hole - 1, depth);
         sort(a, (k < 0 ? hole : k) + 1, hi, depth);
     }
-Type the following commands to make QuickHole.java.
+Compare QuickHole to QuickRnd.  
 
-    $ sed s/Rnd/Hole/g QuickRnd.java > QuickHole.java
-    $ patch QuickHole.java QuickHole.diff
-    $ javac QuickHole.java
-    $ ./random.awk | java -cp :. QuickHole
-    QuickHole sec. = 0.011
-Compare them.  
-
-    $ for N in 1000000 2000000 5000000; do
-    > ./random.awk $N | tee tmp$$ |
-    > java -cp :. QuickRnd; java -cp :. QuickHole < tmp$$; echo ""; done
+    $ ./inspect QuickRnd QuickHole
+    N = 2000000
     QuickRnd sec. = 1.095
     QuickHole sec. = 1.005
 
+    N = 4000000
     QuickRnd sec. = 2.607
     QuickHole sec. = 2.317
 
+    N = 8000000
     QuickRnd sec. = 7.079
     QuickHole sec. = 6.509
 QuickHole is faster than QuickRnd.
