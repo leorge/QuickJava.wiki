@@ -1,4 +1,15 @@
 [**Writing now...*]  
+I have made a hybrid of quicksort,
+merge sort and insertion sort
+in my another C project,.
+Thus, in this project, I have make a QuickMerge.java
+that is a hybrid of QuickLog2
+and [MergeX.java](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html).
+That is hybrid of merge sort and insertion sort.
+of [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
+and [Kevin Wayne](http://www.cs.princeton.edu/~wayne)
+is a optimized version of mergesort.
+
 QuickInsert is hybrid sorting of quicksort and insertion sort like QuickX.
 Type the following commands to make QuickInsert.  
 
