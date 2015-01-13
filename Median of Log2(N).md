@@ -5,8 +5,8 @@ I suggest to select a median of random log2(N) elements as a pivot while N is bi
         int L = ((int)(Math.log(N) / Log2) - 1) | 1;    // odd(log2(N))
         int[] index = new int[L];
         int D = (int)(N / L);       // Block size (= Distance)
-        j = lo + StdRandom.uniform(D);
-        for (i = 0; i < L; i++, j += D) index[i] = j;
+        j = lo + StdRandom.uniform(D);    // randomize
+        for (i = 0; i < L; i++, j += D) index[i] = j;  // pickup
         sortIndex(a, index, 0, L - 1);
         j = index[L >> 1];          // middle index
     }
@@ -26,7 +26,7 @@ Compare QuickLog2 to QuickX.
     QuickLog2 sec. = 7.178
 QuickLog2 is a little faster than QuickX.  
 The following list is histogram of left/(left+right)
-in elements written in C project.
+in elements gotten in C project.
 Left index is log2(n).  
 
     While N > 8 pivot is median of Log2(N), else middle.
