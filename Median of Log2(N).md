@@ -10,15 +10,9 @@ I suggest to select a median of random log2(N) elements as a pivot while N is bi
         sortIndex(a, index, 0, L - 1);
         j = index[L >> 1];          // middle index
     }
-Type the following command to make QuickLog2.java  
+Compare QuickLog2 to QuickX.   
 
-    $ sed s/Hole/Log2/g QuickHole.java > QuickLog2.java
-    $ patch QuickLog2.java QuickLog2.diff
-    $ javac -cp :. QuickLog2.java
-
-Compare to QuickX of Robert Sedgewick and Kevin Wayne.   
-
-    $ ./compare QuickX QuickLog2
+    $ ./inspect QuickX QuickLog2
     N = 2000000
     QuickX sec. = 1.643
     QuickLog2 sec. = 1.521
