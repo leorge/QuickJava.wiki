@@ -12,18 +12,6 @@ Confirm "shuffle" in Quick3way.java.
 
     $ grep -n shuffle Quick3way.java
     44:        StdRandom.shuffle(a);
-Inspect it with
-[random data](https://github.com/leorge/QuickJava/blob/master/random.awk).  
-
-    $ ./random.awk | java -cp :. Quick3way
-    2
-    2
-    3
-    5
-    5
-    6
-    6
-    Quick3way sec. = 0.001
 The following code is a pivot selection in QuickRnd.java.
 Pivot is a random or middle element.  
 
