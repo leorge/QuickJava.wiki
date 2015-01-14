@@ -122,8 +122,8 @@ Compare them.
     mean = 2.919	esd = 0.025	  1 %
     mean = 6.257	esd = 0.079	  1 %
     mean = 6.292	esd = 0.091	  1 %
-Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
-% is `100 * esd / mean`.
+Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.
+% is `100 * esd / mean`.  
 This means that the insertion sort has no effect.  
 
 I can't be satisfied because quick sort is inefficient when N is small.
