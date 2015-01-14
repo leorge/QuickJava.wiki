@@ -29,7 +29,7 @@ Column positions of the following result are adjusted.
     imerge_sort()  usec = 7458019  call = 7999999  compare = 173392657  copy = 8000017
     mi_isort()     usec = 7526718  call = 1048575  compare = 173024544  copy = 8000017
     array_sort()   usec = 5370384  call = 8000481  compare = 176025830  copy = 40336100
-**qsort(3)** call GNU C library.
+**qsort(3)** calls GNU C library.
 Therefore call and copy are uncountable.
 qsort(3),
 [**merge_sort()**](https://github.com/leorge/qmisort/blob/master/merge_sort.c) and
