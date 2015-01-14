@@ -98,7 +98,7 @@ I give up to use merge sort.
 
 Next, I have tried to make a hybrid of quicksort,
 merge sort and insertion sort.
-QuickInsert is hybrid sorting of quicksort and insertion sort like QuickX.  
+**QuickInsert** is hybrid sorting of quicksort and insertion sort like QuickX.  
 
     if (N <= CUTOFF) {
         insertionSort(a, lo, hi);
