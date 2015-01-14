@@ -124,9 +124,16 @@ Compare them.
     mean = 6.292	esd = 0.091	  1 %
 Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.
 % is `100 * esd / mean`.  
-This means that the insertion sort has no effect.  
+The result means that the insertion sort has no effect.  
 
-I can't be satisfied because quick sort is inefficient when N is small.
+Introsort is not expected,
+because number of comparisons of heapsort is about double of quicksort.  
+
+    $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
+    arguments : -N 2000000 -HV 1
+    qsort(3)     usec = 1216465  call = 0         compare = 39349048  copy = 0
+    heap_sort()  usec = 2559825  call = 41096302  compare = 77586908  copy = 47882878
+I can't find a best hybrid sorting in Java.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
