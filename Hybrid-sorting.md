@@ -1,4 +1,3 @@
-[**Writing now...**]  
 I have inspected in another
 [C project](https://github.com/leorge/qmisort).
 Column positions of the following result are adjusted.  
