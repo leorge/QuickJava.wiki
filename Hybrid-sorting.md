@@ -134,6 +134,8 @@ because number of comparisons of heapsort is about double of quicksort.
     qsort(3)     usec = 1216465  call = 0         compare = 39349048  copy = 0
     heap_sort()  usec = 2559825  call = 41096302  compare = 77586908  copy = 47882878
 I can't find a best hybrid sorting in Java.  
+
+I can't be satisfied because quick sort is inefficient when N is small.　　
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
