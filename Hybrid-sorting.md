@@ -127,7 +127,7 @@ Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean
 The result means that the insertion sort has no effect.  
 
 Introsort is not expected,
-because number of comparisons of heapsort is about double of quicksort.  
+because comparisons of heapsort is about double of quicksort.  
 
     $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
     arguments : -N 2000000 -HV 1
