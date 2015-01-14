@@ -1,6 +1,6 @@
-I have inspected in another
+I have inspected some algorithms in another
 [C project](https://github.com/leorge/qmisort).
-Column positions of the following result are adjusted.  
+Column positions of the following results are adjusted.  
 
     $ for N in 2000000 4000000 8000000; do
     >     src/random.awk $N | Debug/Sort -N $N -2mMjaV 1 -P j -X j
@@ -41,7 +41,7 @@ and less than
 is a hybrid sorting of merge sort and insertion sort,
 and is the least comparisons.
 imerge_sort() and mi_isort() are index sorting.
-Therefore copies are approximately qual to **N**,
+Therefore copies are nearly qual to **N**,
 because elements are moved by **cyclic permutation**.
 [**array_sort()**](https://github.com/leorge/qmisort/blob/master/array_sort.c)
 is a hybrid sorting of quicksort, merge sort and insertion sort.
@@ -56,7 +56,7 @@ As a result, copies of qsort_log2() is roughly half of merge_sort().
 qsort(3) seems to be the fastest.
 However, it has another issue.  
 
-I have tried to make a hybrid sort of quicksort, merge sort
+I have tried to make a hybrid of quicksort, merge sort
 and insertion sort to decrease comparisons.
 **QuickMerge** is a hybrid sorting of **QuickLog2** and
 [**MergeX**](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html).
