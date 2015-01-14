@@ -55,7 +55,7 @@ because when a sub-array is empty,
 another sub-array is copied with no comparison.
 As a result, copies of qsort_log2() is roughly half of merge_sort().  
 qsort(3) seems to be the fastest.
-However, it is another problem.  
+However, it has another issue.  
 
 I have tried to make a hybrid sort of quicksort, merge sort
 and insertion sort to decrease comparisons.
