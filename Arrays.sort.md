@@ -1,3 +1,13 @@
+Arrays.sort is evaluated by the following code.  
+
+    public static void main(String[] args) {
+        String[] a = StdIn.readAllStrings();
+        Stopwatch when = new Stopwatch();
+        java.util.Arrays.sort(a);
+        double elapsedTime = when.elapsedTime();
+        show(a);
+        if (isSorted(a)) StdOut.println("ArraysSort sec. = " + elapsedTime);
+    }
 The following inspection was carried out on a virtual console launched
 by Ctrl + Alt + F1~F6
 before GUI login
@@ -7,7 +17,7 @@ with 16GiB RAM,
 and 8 core CPU.
 Press Ctrl + Alt + F7 to return to GUI.
 
-
+    $ ./compare MergeX ArraysSort QuickX QuickLog2
     N = 2000000
     MergeX sec. = 1.586
     Arrays.sort sec. = 1.673
@@ -25,21 +35,23 @@ Press Ctrl + Alt + F7 to return to GUI.
     Arrays.sort sec. = 7.491
     QuickX sec. = 7.05
     QuickLog2 sec. = 6.236
+**Arrays.sort** is slower than
+[QuickX](http://algs4.cs.princeton.edu/23quicksort/QuickX.java.html)
+written by [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
+and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).  
+The following result is gotten in my another C project.  
 
-$ ./compare | tee result
-
-
-    qsort(3)      usec = 939116   spread = 4438   0 % [949532] (948534) 944476 945973 945776 938186 937199 936439 935771 935069 936364 935906
-    qsort_log2()  usec = 799279   spread = 1083   0 % [800080] 800981 801281 (802185) 798629 799689 798545 799215 798901 798842 798837 797866
-    array_sort()  usec = 824734   spread = 437    0 % [824691] 824098 824663 824352 825167 825276 824957 824444 824429 825387 (825680) 824565
-
-    qsort(3)      usec = 2008597  spread = 15876  1 % [2015422] 2013181 2012570 2014029 2028955 (2045960) 2033382 2013555 2001794 1987099 1990533 1990876
-    qsort_log2()  usec = 1682087  spread = 1165   0 % [1681448] 1682152 1679832 1681638 1681866 (1684643) 1682318 1682470 1682267 1681216 1682673 1684442
-    array_sort()  usec = 1738924  spread = 885    0 % [1739930] 1738905 1738761 1739073 1738574 (1740749) 1737790 1740562 1738099 1738257 1740258 1738957
-
-    qsort(3)      usec = 4128751  spread = 16815  0 % [4161728] (4164348) 4160217 4160427 4120024 4124784 4124776 4120574 4119440 4119930 4116564 4120771
-    qsort_log2()  usec = 3483272  spread = 11520  0 % [3487231] 3488337 3478889 3513680 (3518168) 3485263 3479961 3479683 3475875 3473447 3477111 3480471
-    array_sort()  usec = 3623586  spread = 1648   0 % [3615940] 3625372 3622661 3621655 3624988 3624800 (3634188) 3622464 3621057 3624710 3625459 3622692
+    $ for N in 2000000 4000000 8000000; do src/random.awk $N | Release/Sort -N $N -2; done
+    qsort(3)      usec = 960212   spread = 2010  0 % [966389] (964886) 960301 958066 957836 964565 959944 961624 960747 961244 958524 959270
+    qsort_log2()  usec = 822440   spread = 885   0 % [822780] 822746 822492 823074 822933 822243 822333 820694 (823798) 823643 822999 821238
+    
+    qsort(3)      usec = 1979054  spread = 1662  0 % [1993248] 1977729 1978009 (1986405) 1978131 1979191 1982436 1977845 1977590 1980952 1980412 1978247
+    qsort_log2()  usec = 1681158  spread = 2317  0 % [1684802] 1684145 (1685134) 1678404 1681773 1681939 1677496 1679737 1679302 1681682 1683221 1683883
+    
+    qsort(3)      usec = 4140936  spread = 6631  0 % [4192663] 4158512 4137140 4140828 4136387 4137586 4137140 4141013 (4160040) 4143829 4136809 4140113
+    qsort_log2()  usec = 3488274  spread = 4311  0 % [3492005] 3478635 3485809 3489288 3486579 3493202 3492207 3489512 (3493617) 3490291 3491672 3485543  
+qsort(3) calls GNU C library.
+C programs are faster than Java programs.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
