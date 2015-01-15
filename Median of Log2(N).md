@@ -31,7 +31,7 @@ Compare QuickLog2 to QuickX.
     N = 8000000
     QuickX sec. = 7.79
     QuickLog2 sec. = 6.975
-    QuickLog2 is a little faster than QuickX.  
+QuickLog2 is faster than QuickX.  
 The following list is histogram of left/(left+right)
 in elements gotten in C project.
 Left index is log2(n).  
