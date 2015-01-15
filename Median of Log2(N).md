@@ -19,7 +19,7 @@ I suggest to select a median of random log2(N) elements as a pivot while N is bi
     }
 Compare QuickLog2 to QuickX.   
 
-    $ ./inspect QuickX QuickLog2
+    $ ./compare QuickX QuickLog2
     N = 2000000
     QuickX sec. = 1.643
     QuickLog2 sec. = 1.521
