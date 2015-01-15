@@ -6,7 +6,7 @@ Arrays.sort is evaluated by the following code.
         java.util.Arrays.sort(a);
         double elapsedTime = when.elapsedTime();
         show(a);
-        if (isSorted(a)) StdOut.println("ArraysSort sec. = " + elapsedTime);
+        if (isSorted(a)) StdOut.println("Arrays.Sort sec. = " + elapsedTime);
     }
 The following inspection was carried out on a virtual console launched
 by Ctrl + Alt + F1~F6
