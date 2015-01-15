@@ -148,4 +148,4 @@ I can't be satisfied because I guess that quicksort is inefficient when N is sma
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
-[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
+[Next] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
