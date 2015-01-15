@@ -21,17 +21,17 @@ Compare QuickLog2 to QuickX.
 
     $ ./compare QuickX QuickLog2
     N = 2000000
-    QuickX sec. = 1.643
-    QuickLog2 sec. = 1.521
+    QuickX sec. = 1.637
+    QuickLog2 sec. = 1.484
 
     N = 4000000
-    QuickX sec. = 3.528
-    QuickLog2 sec. = 3.264
+    QuickX sec. = 3.681
+    QuickLog2 sec. = 3.358
 
     N = 8000000
-    QuickX sec. = 7.614
-    QuickLog2 sec. = 7.178
-QuickLog2 is a little faster than QuickX.  
+    QuickX sec. = 7.79
+    QuickLog2 sec. = 6.975
+    QuickLog2 is a little faster than QuickX.  
 The following list is histogram of left/(left+right)
 in elements gotten in C project.
 Left index is log2(n).  
