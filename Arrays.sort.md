@@ -14,7 +14,8 @@ before GUI login
 on ubuntu 14.04LTS
 with 16GiB RAM,
 9MiB cache
-and 8 core CPU.
+and 8 core CPU
+to get accurate time.
 Press Ctrl + Alt + F7 to return to GUI.
 
     $ ./compare MergeX ArraysSort QuickX QuickLog2
