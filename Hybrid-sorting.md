@@ -46,7 +46,7 @@ because elements are moved by **cyclic permutation**.
 [**array_sort()**](https://github.com/leorge/qmisort/blob/master/array_sort.c)
 is a hybrid sorting of quicksort, merge sort and insertion sort.
 Copies of it is less than half of qsort_log2(),
-because quicksort is an array sorting and others are index sorting.
+because quicksort in array_sort() is an array sorting and others are index sorting.
 Copies of qsort_log2() is half of comparisons,
 because probability of copy or not is about **0.5**.
 Copies of merge_sort() is greater than comparisons,
@@ -77,7 +77,7 @@ quicksort is switched to merge sort.
         depth--;
 Compare them.  
 
-    $ ./inspect MergeX QuickMerge QuickLog2
+    $ ./compare MergeX QuickMerge QuickLog2
     N = 2000000
     MergeX sec. = 1.68
     QuickMerge sec. = 1.466
