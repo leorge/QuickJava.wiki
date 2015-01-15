@@ -35,7 +35,7 @@ And watch continuous equal elements to exclude partitioning.
     }
 Compare QuickHole to QuickRnd.  
 
-    $ ./inspect QuickRnd QuickHole
+    $ ./compare QuickRnd QuickHole
     N = 2000000
     QuickRnd sec. = 1.095
     QuickHole sec. = 1.005
