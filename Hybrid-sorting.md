@@ -79,19 +79,19 @@ Compare them.
 
     $ ./compare MergeX QuickMerge QuickLog2
     N = 2000000
-    MergeX sec. = 1.68
-    QuickMerge sec. = 1.466
-    QuickLog2 sec. = 1.419
-    
+    MergeX sec. = 1.774
+    QuickMerge sec. = 1.551
+    QuickLog2 sec. = 1.536
+
     N = 4000000
-    MergeX sec. = 3.745
-    QuickMerge sec. = 3.204
-    QuickLog2 sec. = 3.108
-    
+    MergeX sec. = 3.95
+    QuickMerge sec. = 3.424
+    QuickLog2 sec. = 3.262
+
     N = 8000000
-    MergeX sec. = 8.261
-    QuickMerge sec. = 6.944
-    QuickLog2 sec. = 6.635
+    MergeX sec. = 8.767    
+    QuickMerge sec. = 7.514
+    QuickLog2 sec. = 7.212
 QuickMerge is not faster than QuickLog2.
 I give up to use merge sort.  
 
@@ -105,21 +105,33 @@ Next, I have tried to make a hybrid of quicksort and insertion sort.
 
 Compare them.  
 
-    $ for N in 2000000 4000000 8000000; do
-    >     ./random.awk $N > data$$
-    >     for a in QuickLog2 QuickInsert; do
-    >         for i in {1..10}; do
-    >            java -cp :../sort/princeton/:. $a < data$$ | awk 'NF>1 {print $NF}'
-    >         done | tee esd$$
-    >         cat esd$$ | xargs ./esd.awk
-    >     done
-    > done | awk 'NF>1'
-    mean = 1.349	esd = 0.023	  2 %
-    mean = 1.366	esd = 0.046	  3 %
-    mean = 2.923	esd = 0.030	  1 %
-    mean = 2.919	esd = 0.025	  1 %
-    mean = 6.257	esd = 0.079	  1 %
-    mean = 6.292	esd = 0.091	  1 %
+    $ ./compare QuickInsert QuickLog2
+    N = 2000000
+    QuickInsert sec. = 1.677
+    QuickLog2 sec. = 1.532
+
+    N = 4000000
+    QuickInsert sec. = 3.333
+    QuickLog2 sec. = 3.333
+
+    N = 8000000
+    QuickInsert sec. = 7.07
+    QuickLog2 sec. = 7.095
+QuickInsert and QuickLog2 is comparable.
+The following result is accurate measurement with
+[esd](https://github.com/leorge/QuickJava/blob/master/esd)
+and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
+
+    $ ./esd 
+    N = 2000000
+    QuickInsert : mean = 1.536 esd = 0.036 2 %
+    QuickLog2 : mean = 1.541 esd = 0.027 2 %
+    N = 4000000
+    QuickInsert : mean = 3.285 esd = 0.038 1 %
+    QuickLog2 : mean = 3.294 esd = 0.038 1 %
+    N = 8000000
+    QuickInsert : mean = 7.054 esd = 0.094 1 %
+    QuickLog2 : mean = 7.054 esd = 0.091 1 %
 Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
@@ -131,8 +143,8 @@ because comparisons of heapsort is about double of quicksort.
     arguments : -N 2000000 -HV 1
     qsort(3)     usec = 1216465  call = 0         compare = 39349048  copy = 0
     heap_sort()  usec = 2559825  call = 41096302  compare = 77586908  copy = 47882878
-I can't find a best hybrid sorting in Java.  
-I can't be satisfied because I guess quick sort is inefficient when N is small.　　
+I failed to find a best hybrid sorting in Java.  
+I can't be satisfied because I guess that quicksort is inefficient when N is small.　　
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
