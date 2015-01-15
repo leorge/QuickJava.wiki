@@ -1,5 +1,12 @@
 I suggest to select a median of random log2(N) elements as a pivot while N is big.  
 
+    private static final int CUTOFF = 40;  // cutoff to middle pivot, must be >= 1
+                    :
+                    :
+    if (N == 2) {
+        if (less(a[hi], a[lo])) exch(a, lo, hi);
+        return;
+    }
     if (N <= CUTOFF) j = lo + (hi - lo) / 2;     // middle element
     else {
         int L = ((int)(Math.log(N) / Log2) - 1) | 1;    // odd(log2(N))
