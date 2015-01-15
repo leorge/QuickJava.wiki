@@ -59,7 +59,6 @@ Inspect same data.
     ArraysSort sec. = 0.027
 Inspect zigzag data.  
 
-    $ for i in `seq 0 49999`; do echo 999999; echo 000000; done > tmp$$
     $ for i in `seq 0 499999`; do echo 999999; echo 000000; done > tmp$$
     $ wc tmp$$
     1000000 1000000 7000000 tmp26508
@@ -128,7 +127,8 @@ Inspect valley data.
             at QuickRnd.sort(QuickRnd.java:63)
     Exception in thread "main" java.lang.StackOverflowError
             at QuickHole.sort(QuickHole.java:75)
-QuickRnd and QuickHole have crashed!
+QuickRnd and QuickHole crashed!
+Inspect QuickX killer again.  
 
 
 ***
