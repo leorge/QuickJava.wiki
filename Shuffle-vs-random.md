@@ -18,9 +18,9 @@ Pivot is a random or middle element.
 
     Comparable v = a[lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) >> 1))];
 Compare QuickRnd to Quick3way with a shell script
-[inspect](https://github.com/leorge/QuickJava/blob/master/inspect).  
+[compare](https://github.com/leorge/QuickJava/blob/master/compare).  
 
-    $ ./inspect Quick3way QuickRnd
+    $ ./compare Quick3way QuickRnd
     N = 2000000
     Quick3way sec. = 4.309
     QuickRnd sec. = 2.604
