@@ -54,5 +54,5 @@ qsort(3) calls GNU C library.
 C programs are faster than Java programs.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)
+[Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)  
 [Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/inspection)
