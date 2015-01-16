@@ -1,5 +1,5 @@
 Conventional quicksort uses swaps to exchange 2 elements by 3 copies.
-But I think it is a waste of time.
+However, I think it is a waste of time.
 I suggest to move greater or equal element and less element alternatively.
 Its behavior is like to positive hole in the electric current.
 And watch continuous equal elements to exclude partitioning.  
