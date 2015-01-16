@@ -129,6 +129,7 @@ QuickRnd and QuickHole **crashed!**
             at QuickX.sort(QuickX.java:60)
             at QuickX.sort(QuickX.java:92)
 QuickX **crashed** again!  
+There is a problem in QuickRnd, QuickHole and QuickX.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
