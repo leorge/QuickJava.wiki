@@ -9,7 +9,7 @@ Inspect Java programs work correctly or not with a script
     QuickX
     DummySort unsorted!
     ArraysSort
-DummySort don't sort,
+DummySort doesn't sort,
 and others work correctly.  
 
     $ ./random.awk | java -cp :. DummySort | xargs echo
