@@ -36,7 +36,7 @@ Press Ctrl + Alt + F7 to return to GUI.
     Arrays.sort sec. = 7.491
     QuickX sec. = 7.05
     QuickLog2 sec. = 6.236
-**Arrays.sort** is slower than
+**Arrays.sort is slower** than
 [QuickX](http://algs4.cs.princeton.edu/23quicksort/QuickX.java.html)
 written by [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
 and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).  
