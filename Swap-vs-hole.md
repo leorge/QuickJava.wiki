@@ -7,8 +7,8 @@ And watch continuous equal elements to exclude partitioning.
     private static void sort(Comparable[] a, int lo, int hi, int depth) { 
         if (hi <= lo) return;
         int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) >> 1));
-        Comparable v = a[j];	// Save a pivot
-        a[j] = a[hi];			// dig a hole
+        Comparable v = a[j];    // Save a pivot
+        a[j] = a[hi];	        // dig a hole in the last element
         int	hole = hi;
         j = hi - 1;
         int k = -1;	// to exclude continuous equl elements from partitioning
@@ -32,6 +32,12 @@ And watch continuous equal elements to exclude partitioning.
         sort(a, lo, hole - 1, depth);
         sort(a, (k < 0 ? hole : k) + 1, hi, depth);
     }
+Asymmetric search is to resolve few data problem.
+Search greater or equal element to catch up equal elements for zigzag data [n,1,n,1,...].
+If skip equal elements, zigzag data would be a worst case.
+Search less element to leave equal elements for the same data [n,n,n,...].
+If catch up equal element, every equal elements must be moved.
+Combination of two searchs works good for a few data problem.  
 Compare QuickHole to QuickRnd.  
 
     $ ./compare QuickRnd QuickHole
