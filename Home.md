@@ -24,7 +24,7 @@ files from princeton university and build them.
 [Build](https://github.com/leorge/QuickJava/blob/master/build) application programs.  
 
     $ ./build
-
+Ignore warnings.  
 This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 with C language.
