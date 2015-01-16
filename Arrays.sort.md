@@ -54,7 +54,7 @@ The following result is gotten in my another C project.
     qsort(3)      usec = 4140936  spread = 6631  0 % [4192663] 4158512 4137140 4140828 4136387 4137586 4137140 4141013 (4160040) 4143829 4136809 4140113
     qsort_log2()  usec = 3488274  spread = 4311  0 % [3492005] 3478635 3485809 3489288 3486579 3493202 3492207 3489512 (3493617) 3490291 3491672 3485543  
 qsort(3) calls GNU C library.
-C programs are faster than Java programs.
+C program is faster than Java program.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)  
