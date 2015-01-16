@@ -131,7 +131,7 @@ and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
     mean = 1.593	esd = 0.026	  2 %
     mean = 3.463	esd = 0.023	  1 %
     mean = 7.495	esd = 0.059	  1 %
-Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.
+Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
 
