@@ -122,7 +122,7 @@ The following result is accurate measurement with
 [esd](https://github.com/leorge/QuickJava/blob/master/esd)
 and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 
-    $ ./esd 
+    $ ./esd QuickInsert QuickLog2
     N = 2000000
     QuickInsert : mean = 1.536 esd = 0.036 2 %
     QuickLog2 : mean = 1.541 esd = 0.027 2 %
