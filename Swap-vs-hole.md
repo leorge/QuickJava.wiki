@@ -30,7 +30,7 @@ And watch continuous equal elements to exclude partitioning.
         }
         a[hole] = v;	// burry the hole
         sort(a, lo, hole - 1, depth);
-        sort(a, (k < 0 ? hole : k) + 1, hi, depth);
+        sort(a, (k < 0 ? hole : k) + 1, hi, depth);  // exclude continuous equal elements
     }
 Asymmetric search is to resolve few data problem.
 Search greater or equal element to catch up equal elements for zigzag data [n,1,n,1,...].
