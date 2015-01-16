@@ -15,14 +15,17 @@ If you have not installed **git**,
 click **<>** button in the right tab in this page,
 and click **Download ZIP** button.
 However I recommend to install git,
-because it is easy to update files by following command.  
+because it is easy to update files by the following command.  
 
     $ git pull
-Download from princeton university and
-[build](https://github.com/leorge/QuickJava/blob/master/build)
-all programs.  
+[Download](https://github.com/leorge/QuickJava/blob/master/download)
+files from princeton university and build them.
+
+    $ ./download
+[Build](https://github.com/leorge/QuickJava/blob/master/build) application programs.  
 
     $ ./build
+
 This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 with C language.
