@@ -1,4 +1,3 @@
-[**Editing wiki pages...**]  
 Welcome to the QuickJava wiki!
 
 I have created this
