@@ -21,10 +21,10 @@ because it is easy to update files by the following command.
 files from princeton university and build them.
 
     $ ./download
+Ignore warnings.  
 [Build](https://github.com/leorge/QuickJava/blob/master/build) application programs.  
 
     $ ./build
-Ignore warnings.  
 This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 with C language.
