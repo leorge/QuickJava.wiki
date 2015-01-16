@@ -17,10 +17,10 @@ The following code selects a pivot while N > 40.
 It chose a pivot from fixed position in a array.
 Therefore, it is possible to make a worst data.  
 [KillerQuickX.pl](https://github.com/leorge/QuickJava/blob/master/KillQuickX.pl)
-put largest 4 elements n-2, n-1, n, n-3 at lo, lo+eps, hi-eps, hi in array.
-So, QuickX chooses n-2 as m1, n-3 as m3 and m2 is less than n-3,
-then m3(=n-3) is choosed as ninther.
-Thus, array is divided to 3 greater elements(n, n-1, n-2) and pivot(n-3) and others.  
+put largest 4 elements n-3, n-2, n-1, n-4 at lo, lo+eps, hi-eps, hi in array.
+So, QuickX chooses n-3 as m1, n-4 as m3 and m2 is less than n-4,
+then m3(=n-4) is choosed as ninther.
+Thus, an array is divided to 3 greater elements(n-1, n-2, n-3) and a pivot(n-4) and others.  
 
     $ for N in 10000 20000 30000 40000; do
     > ./KillQuickX.pl $N | java -cp :. QuickX 2> tmp$$; done |
@@ -47,36 +47,36 @@ Confirm the behavior by
 [QuickX.pl](https://github.com/leorge/QuickJava/blob/master/QuickX.pl).  
 
     $ ./KillQuickX.pl 64 | xargs ./QuickX.pl
-    pivot 61 is at 63 in (62,..,63,......,64,..,58,53,08,61) N = 64
-    pivot 57 is at 59 in (58,..,59,......,60,..,54,50,55,57) N = 60
-    pivot 53 is at 55 in (54,..,55,......,56,..,50,46,01,53) N = 56
-    pivot 49 is at 51 in (50,..,51,......,52,..,46,38,47,49) N = 52
-    pivot 45 is at 47 in (46,..,47,......,48,..,42,38,02,45) N = 48
-    pivot 41 is at 43 in (42,..,43,......,44,..,40,38,03,41) N = 44
-    pivot 39 is at 39 in (40,..,19,..,39) N = 40
-    pivot 37 is at 37 in (38,..,18,..,37) N = 38
-    pivot 35 is at 35 in (36,..,17,..,35) N = 36
-    pivot 33 is at 33 in (34,..,16,..,33) N = 34
-    pivot 31 is at 31 in (32,..,15,..,31) N = 32
-    pivot 29 is at 29 in (30,..,14,..,29) N = 30
-    pivot 27 is at 27 in (28,..,13,..,27) N = 28
-    pivot 25 is at 25 in (26,..,12,..,25) N = 26
-    pivot 23 is at 23 in (24,..,11,..,23) N = 24
-    pivot 21 is at 21 in (22,..,10,..,21) N = 22
-    pivot 19 is at 19 in (20,..,09,..,19) N = 20
-    pivot 17 is at 17 in (18,..,08,..,17) N = 18
-    pivot 15 is at 15 in (16,..,01,..,15) N = 16
-    pivot 13 is at 13 in (14,..,02,..,13) N = 14
-    pivot 11 is at 11 in (12,..,03,..,11) N = 12
-    pivot 09 is at 9 in (10,..,04,..,09) N = 10
-    insertion sort (08 07 06 05 04 03 02 01)
-    insertion sort (44 43 42)
-    insertion sort (48 47 46)
-    insertion sort (52 51 50)
-    insertion sort (56 55 54)
-    insertion sort (60 59 58)
-    insertion sort (64 63 62)
-    01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64
+    pivot 60 is at 63 in (61,..,62,......,63,..,57,52,07,60) N = 64
+    pivot 56 is at 59 in (57,..,58,......,59,..,53,49,54,56) N = 60
+    pivot 52 is at 55 in (53,..,54,......,55,..,49,45,00,52) N = 56
+    pivot 48 is at 51 in (49,..,50,......,51,..,45,37,46,48) N = 52
+    pivot 44 is at 47 in (45,..,46,......,47,..,41,37,01,44) N = 48
+    pivot 40 is at 43 in (41,..,42,......,43,..,39,37,02,40) N = 44
+    pivot 38 is at 39 in (39,..,18,..,38) N = 40
+    pivot 36 is at 37 in (37,..,17,..,36) N = 38
+    pivot 34 is at 35 in (35,..,16,..,34) N = 36
+    pivot 32 is at 33 in (33,..,15,..,32) N = 34
+    pivot 30 is at 31 in (31,..,14,..,30) N = 32
+    pivot 28 is at 29 in (29,..,13,..,28) N = 30
+    pivot 26 is at 27 in (27,..,12,..,26) N = 28
+    pivot 24 is at 25 in (25,..,11,..,24) N = 26
+    pivot 22 is at 23 in (23,..,10,..,22) N = 24
+    pivot 20 is at 21 in (21,..,09,..,20) N = 22
+    pivot 18 is at 19 in (19,..,08,..,18) N = 20
+    pivot 16 is at 17 in (17,..,07,..,16) N = 18
+    pivot 14 is at 15 in (15,..,00,..,14) N = 16
+    pivot 12 is at 13 in (13,..,01,..,12) N = 14
+    pivot 10 is at 11 in (11,..,02,..,10) N = 12
+    pivot 08 is at 9 in (09,..,03,..,08) N = 10
+    insertion sort (07 06 05 04 03 02 01 00)
+    insertion sort (43 42 41)
+    insertion sort (47 46 45)
+    insertion sort (51 50 49)
+    insertion sort (55 54 53)
+    insertion sort (59 58 57)
+    insertion sort (63 62 61)
+    00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63
 4 elements are decreased While N>40.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
