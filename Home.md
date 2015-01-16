@@ -11,14 +11,14 @@ Download this project first.
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
 If you have not installed **git**,
-click **<>** button in the right tab in this page,
+click **<>** button on the right tab in this page,
 and click **Download ZIP** button.
-However I recommend to install git,
+However, I recommend to install git,
 because it is easy to update files by the following command.  
 
     $ git pull
 [Download](https://github.com/leorge/QuickJava/blob/master/Download)
-files from princeton university and build them.
+files from princeton university and build.
 
     $ ./download
 Ignore warnings.  
