@@ -1,4 +1,5 @@
-Arrays.sort is evaluated by the following code.  
+Arrays.sort is a Java library,
+and evaluated by the following code.  
 
     public static void main(String[] args) {
         String[] a = StdIn.readAllStrings();
