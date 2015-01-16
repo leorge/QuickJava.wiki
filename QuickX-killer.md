@@ -19,9 +19,9 @@ Therefore, it is possible to make a worst data.
 [KillerQuickX.pl](https://github.com/leorge/QuickJava/blob/master/KillQuickX.pl)
 put largest 4 elements n-3, n-2, n-1, n-4 at lo, lo+eps, hi-eps, hi in an array.
 Therefore, QuickX chooses n-3 as m1, n-4 as m3, and m2 is less than n-4,
-then m3(=n-4) is choosed as ninther.
+then m3(=n-4) is chosen as ninther.
 Thus, an array is divided to 3 greater elements(n-1, n-2, n-3) and a pivot(n-4) and others.
-This data make time complexity of QuickX to O(N^2), and space complexity to O(N).
+This data make space complexity of QuickX to O(N).  
 
     $ for N in 10000 20000 30000 40000; do
     > ./KillQuickX.pl $N | java -cp :. QuickX 2> tmp$$; done |
