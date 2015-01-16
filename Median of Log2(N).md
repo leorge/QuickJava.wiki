@@ -1,5 +1,7 @@
 I suggest to select a median of random log2(N) elements
-as a pivot while N is big in QuickLog2.java.  
+as a pivot while N is big.
+The following code is a pivot choice in
+[QuickLog2.java](https://github.com/leorge/QuickJava/blob/master/QuickLog2.diff).  
 
     private static final int CUTOFF = 40;  // cutoff to middle pivot, must be >= 1
                     :
@@ -85,7 +87,8 @@ Very sharp like an arrowhead.
     19                                                  1
     20                                           1      1
     21               1
-Not sharp.  
+Not sharp.
+Median of Log2(N) is more efficient than median of 3.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [QuickX killer](https://github.com/leorge/QuickJava/wiki/QuickX-killer)  
