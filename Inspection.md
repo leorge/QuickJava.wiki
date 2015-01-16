@@ -44,6 +44,8 @@ Inspect sorted data in reverse.
     QuickLog2 sec. = 0.374
     QuickX sec. = 0.437
     ArraysSort sec. = 0.064
+Only Quick3way is slower than the baseline.
+However it is not so wrong.  
 Inspect same data.
 
     $ for i in `seq 0 999999`; do echo 123456; done > tmp$$
@@ -57,6 +59,7 @@ Inspect same data.
     QuickLog2 sec. = 0.039
     QuickX sec. = 0.09
     ArraysSort sec. = 0.027
+No problem.  
 Inspect zigzag data.  
 
     $ for i in `seq 0 499999`; do echo 999999; echo 000000; done > tmp$$
@@ -76,6 +79,7 @@ Inspect zigzag data.
     QuickLog2 sec. = 0.13
     QuickX sec. = 0.135
     ArraysSort sec. = 0.236
+No problem.  
 Inspect median-of-3 killer  
 
     $ echo 999999 > tmp$$
@@ -127,7 +131,9 @@ Inspect valley data.
             at QuickRnd.sort(QuickRnd.java:63)
     Exception in thread "main" java.lang.StackOverflowError
             at QuickHole.sort(QuickHole.java:75)
-QuickRnd and QuickHole crashed!  
+QuickRnd and QuickHole **crashed!**
+Only Quick3way is slower than the baseline.
+However it is not so wrong.  
 [Kill QuickX](https://github.com/leorge/QuickJava/wiki/QuickX-killer) again.  
 
     $ ./KillQuickX.pl 1000000 > tmp$$
@@ -145,7 +151,9 @@ QuickRnd and QuickHole crashed!
     Exception in thread "main" java.lang.StackOverflowError
             at QuickX.sort(QuickX.java:60)
             at QuickX.sort(QuickX.java:92)
-QuickX crashed again!  
+QuickX **crashed** again!
+Only Quick3way is slower than the baseline.
+However it is not so wrong.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
