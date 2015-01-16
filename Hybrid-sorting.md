@@ -123,15 +123,14 @@ The following result is accurate measurement with
 and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 
     $ ./esd QuickInsert QuickLog2
-    N = 2000000
-    QuickInsert : mean = 1.536 esd = 0.036 2 %
-    QuickLog2 : mean = 1.541 esd = 0.027 2 %
-    N = 4000000
-    QuickInsert : mean = 3.285 esd = 0.038 1 %
-    QuickLog2 : mean = 3.294 esd = 0.038 1 %
-    N = 8000000
-    QuickInsert : mean = 7.054 esd = 0.094 1 %
-    QuickLog2 : mean = 7.054 esd = 0.091 1 %
+    QuickInsert
+    mean = 1.556	esd = 0.012	  1 %
+    mean = 3.397	esd = 0.040	  1 %
+    mean = 7.482	esd = 0.057	  1 %
+    QuickLog2
+    mean = 1.593	esd = 0.026	  2 %
+    mean = 3.463	esd = 0.023	  1 %
+    mean = 7.495	esd = 0.059	  1 %
 Formula of esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
