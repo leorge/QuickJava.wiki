@@ -37,7 +37,7 @@ Search greater or equal element to catch up equal elements for zigzag data [n,1,
 If skip equal elements, zigzag data would be a worst case.
 Search less element to leave equal elements for the same data [n,n,n,...].
 If catch up equal element, every equal elements must be moved.
-Mutual complement of them works good for a few data problem.  
+Mutual complement of them prevent from a few data problem.  
 Compare QuickHole to QuickRnd.  
 
     $ ./compare QuickRnd QuickHole
