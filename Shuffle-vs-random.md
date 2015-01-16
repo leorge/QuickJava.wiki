@@ -1,7 +1,7 @@
 [Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
 use shuffling in
 [quicksort](http://algs4.cs.princeton.edu/23quicksort/).
-I think
+However, I think
 [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html).shuffle
 is expensive because of O(N).
 It calls StdRandom.Uniform N times.
