@@ -28,4 +28,4 @@ This project is based on my another project
 with C language.
 ***
 [First] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
-[Last] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)  
+[Last] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
