@@ -145,7 +145,7 @@ QuickRnd and QuickHole crashed!
     Exception in thread "main" java.lang.StackOverflowError
             at QuickX.sort(QuickX.java:60)
             at QuickX.sort(QuickX.java:92)
-QuickX crashed again!
+QuickX crashed again!  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
