@@ -79,26 +79,6 @@ Inspect **zigzag** data.
     QuickX sec. = 0.135
     ArraysSort sec. = 0.236
 No problem.  
-Inspect **median-of-3 killer**.  
-
-    $ echo 999999 > tmp$$
-    $ seq -w 0 999998 >> tmp$$
-    $ wc tmp$$
-    1000000 1000000 7000000 tmp26508
-    $ head -4 tmp$$
-    999999
-    000000
-    000001
-    000002
-    $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
-    > java -cp :. $a < tmp$$ | awk 'NF>1'; done
-    Quick3way sec. = 0.99
-    QuickRnd sec. = 0.375
-    QuickHole sec. = 0.392
-    QuickLog2 sec. = 0.515
-    QuickX sec. = 0.366
-    ArraysSort sec. = 0.029
-No problem.  
 Inspect **valley** data.  
 
     $ seq -w 999999 -2 1 > tmp$$
