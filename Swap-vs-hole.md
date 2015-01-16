@@ -6,7 +6,7 @@ And watch continuous equal elements to exclude partitioning.
 
     private static void sort(Comparable[] a, int lo, int hi, int depth) { 
         if (hi <= lo) return;
-        int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) / 2));
+        int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) >> 1));
         Comparable v = a[j];	// Save a pivot
         a[j] = a[hi];			// dig a hole
 
