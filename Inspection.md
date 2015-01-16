@@ -31,7 +31,7 @@ Inspect sorted data.
     QuickLog2 sec. = 0.371
     QuickX sec. = 0.27
     ArraysSort sec. = 0.03
-Only Quick3way is slower than baseline.
+Only Quick3way is slower than the baseline.
 However it is not so wrong.  
 Inspect sorted data in reverse.  
 
@@ -95,7 +95,7 @@ Inspect median-of-3 killer
     QuickLog2 sec. = 0.515
     QuickX sec. = 0.366
     ArraysSort sec. = 0.029
-Only Quick3way is slower than baseline.
+Only Quick3way is slower than the baseline.
 However it is not so wrong.  
 Inspect valley data.  
 
