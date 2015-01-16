@@ -127,10 +127,25 @@ Inspect valley data.
             at QuickRnd.sort(QuickRnd.java:63)
     Exception in thread "main" java.lang.StackOverflowError
             at QuickHole.sort(QuickHole.java:75)
-QuickRnd and QuickHole crashed!
-Inspect QuickX killer again.  
+QuickRnd and QuickHole crashed!  
+[Kill QuickX](https://github.com/leorge/QuickJava/wiki/QuickX-killer) again.  
 
-
+    $ ./KillQuickX.pl 1000000 > tmp$$
+    $ rm err
+    $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
+    > java -cp :. $a < tmp$$ 2>> err | awk 'NF>1'; done
+    Quick3way sec. = 0.972
+    QuickRnd sec. = 0.582
+    QuickHole sec. = 0.601
+    QuickLog2 sec. = 0.756
+    ArraysSort sec. = 0.545
+    $ wc err
+     1025  2053 32824 err
+    $ uniq err
+    Exception in thread "main" java.lang.StackOverflowError
+            at QuickX.sort(QuickX.java:60)
+            at QuickX.sort(QuickX.java:92)
+QuickX crashed again!
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
