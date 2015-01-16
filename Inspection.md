@@ -95,6 +95,7 @@ Inspect **valley** data.
     999994
     999996
     999998
+    $ rm err
     $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
     > java -cp :. $a < tmp$$ 2>> err | awk 'NF>1'; done
     Quick3way sec. = 0.914
