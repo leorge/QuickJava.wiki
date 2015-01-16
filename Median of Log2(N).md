@@ -1,4 +1,5 @@
-I suggest to select a median of random log2(N) elements as a pivot while N is big.  
+I suggest to select a median of random log2(N) elements
+as a pivot while N is big in QuickLog2.java.  
 
     private static final int CUTOFF = 40;  // cutoff to middle pivot, must be >= 1
                     :
