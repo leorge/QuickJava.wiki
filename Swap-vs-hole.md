@@ -9,7 +9,6 @@ And watch continuous equal elements to exclude partitioning.
         int j = lo + (depth++ < CUTOFF ? StdRandom.uniform(hi - lo + 1) : ((hi -  lo) >> 1));
         Comparable v = a[j];	// Save a pivot
         a[j] = a[hi];			// dig a hole
-
         int	hole = hi;
         j = hi - 1;
         int k = -1;	// to exclude continuous equl elements from partitioning
