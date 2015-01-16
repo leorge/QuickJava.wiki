@@ -14,13 +14,14 @@ The following code selects a pivot while N > 40.
         int ninther = median3(a, m1, m2, m3);
         exch(a, ninther, lo);
     }
-It chose a pivot from fixed position in a array.
+It chose a pivot from fixed position in an array.
 Therefore, it is possible to make a worst data.  
 [KillerQuickX.pl](https://github.com/leorge/QuickJava/blob/master/KillQuickX.pl)
-put largest 4 elements n-3, n-2, n-1, n-4 at lo, lo+eps, hi-eps, hi in array.
-So, QuickX chooses n-3 as m1, n-4 as m3 and m2 is less than n-4,
+put largest 4 elements n-3, n-2, n-1, n-4 at lo, lo+eps, hi-eps, hi in an array.
+Therefore, QuickX chooses n-3 as m1, n-4 as m3, and m2 is less than n-4,
 then m3(=n-4) is choosed as ninther.
-Thus, an array is divided to 3 greater elements(n-1, n-2, n-3) and a pivot(n-4) and others.  
+Thus, an array is divided to 3 greater elements(n-1, n-2, n-3) and a pivot(n-4) and others.
+This data make time complexity of QuickX to O(N^2), and space complexity to O(N).
 
     $ for N in 10000 20000 30000 40000; do
     > ./KillQuickX.pl $N | java -cp :. QuickX 2> tmp$$; done |
@@ -39,11 +40,12 @@ Thus, an array is divided to 3 greater elements(n-1, n-2, n-3) and a pivot(n-4) 
             at QuickX.sort(QuickX.java:92)
             at QuickX.sort(QuickX.java:92)
 **Crashed!**  
+Confirm line 92.  
 
     $ nl -b a QuickX.java | grep 92
         92         sort(a, lo, j);
 This mean that depth of recursive call has exceeded limit of stack.  
-Confirm the behavior by
+Confirm the behavior of pivot choice by
 [QuickX.pl](https://github.com/leorge/QuickJava/blob/master/QuickX.pl).  
 
     $ ./KillQuickX.pl 64 | xargs ./QuickX.pl
@@ -77,7 +79,9 @@ Confirm the behavior by
     insertion sort (59 58 57)
     insertion sort (63 62 61)
     00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63
-4 elements are decreased While N>40.  
+4 elements are decreased While N>40.
+It means that depth of stack is required about N/4.
+Therefore, if N is very large, depth of stack exceeds the limit.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Swap vs hole](https://github.com/leorge/QuickJava/wiki/Swap-vs-hole)  
