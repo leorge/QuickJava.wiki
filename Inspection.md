@@ -20,7 +20,7 @@ Get a baseline when N = 100000.
     $ ./random.awk 1000000 | java -cp :. QuickLog2 | awk 'NF>1'
     QuickLog2 sec. = 0.747
 
-Inspect sorted data.  
+Inspect **sorted** data.  
 
     $ seq -w 0 999999 > tmp$$    # get sequential data 000000..999999
     $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
@@ -33,7 +33,7 @@ Inspect sorted data.
     ArraysSort sec. = 0.03
 Only Quick3way is slower than the baseline.
 However it is not so wrong.  
-Inspect sorted data in reverse.  
+Inspect sorted data in **reverse**.  
 
     $ seq -w 0 999999 | sort -r > tmp$$
     $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
@@ -45,7 +45,7 @@ Inspect sorted data in reverse.
     QuickX sec. = 0.437
     ArraysSort sec. = 0.064
 No problem.  
-Inspect same data.
+Inspect **same** data.
 
     $ for i in `seq 0 999999`; do echo 123456; done > tmp$$
     $ wc tmp$$
@@ -59,7 +59,7 @@ Inspect same data.
     QuickX sec. = 0.09
     ArraysSort sec. = 0.027
 No problem.  
-Inspect zigzag data.  
+Inspect **zigzag** data.  
 
     $ for i in `seq 0 499999`; do echo 999999; echo 000000; done > tmp$$
     $ wc tmp$$
@@ -79,7 +79,7 @@ Inspect zigzag data.
     QuickX sec. = 0.135
     ArraysSort sec. = 0.236
 No problem.  
-Inspect median-of-3 killer  
+Inspect **median-of-3 killer**.  
 
     $ echo 999999 > tmp$$
     $ seq -w 0 999998 >> tmp$$
@@ -99,7 +99,7 @@ Inspect median-of-3 killer
     QuickX sec. = 0.366
     ArraysSort sec. = 0.029
 No problem.  
-Inspect valley data.  
+Inspect **valley** data.  
 
     $ seq -w 999999 -2 1 > tmp$$
     $ head -3 tmp$$
@@ -130,7 +130,7 @@ Inspect valley data.
     Exception in thread "main" java.lang.StackOverflowError
             at QuickHole.sort(QuickHole.java:75)
 QuickRnd and QuickHole **crashed!**  
-[Kill QuickX](https://github.com/leorge/QuickJava/wiki/QuickX-killer) again.  
+[**Kill QuickX**](https://github.com/leorge/QuickJava/wiki/QuickX-killer) again.  
 
     $ ./KillQuickX.pl 1000000 > tmp$$
     $ rm err
