@@ -12,7 +12,7 @@ Confirm "shuffle" in
 [Quick3way.java](http://algs4.cs.princeton.edu/23quicksort/Quick3way.java.html).  
 
     $ grep -n shuffle Quick3way.java
-    44:        StdRandom.shuffle(a);
+    45:        StdRandom.shuffle(a);
 The following code is a pivot selection in QuickRnd.java.
 Pivot is a random or middle element.  
 
