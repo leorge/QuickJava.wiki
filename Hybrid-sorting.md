@@ -54,7 +54,8 @@ because when a sub-array is empty,
 another sub-array is copied with no comparison.
 As a result, copies of qsort_log2() is roughly half of merge_sort().  
 qsort(3) seems to be the fastest.
-However, it has another issue.  
+However, other functions waste time to generate several information to debug.
+Therefore, accurate time should be measured by Release build program.  
 
 I have tried to make a hybrid of quicksort, merge sort
 and insertion sort to decrease comparisons.
@@ -135,7 +136,7 @@ Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
 
-Introsort is not expected,
+Introsort is not expectable,
 because comparisons of heapsort is about double of quicksort.  
 
     $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
@@ -143,7 +144,7 @@ because comparisons of heapsort is about double of quicksort.
     qsort(3)     usec = 1216465  call = 0         compare = 39349048  copy = 0
     heap_sort()  usec = 2559825  call = 41096302  compare = 77586908  copy = 47882878
 I failed to find a best hybrid sorting in Java.  
-I can't be satisfied because I guess that quicksort is inefficient when N is small.　　
+I'm not satisfied because quicksort seems to be inefficient when N is small.　　
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Median of Log2(N)](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))  
