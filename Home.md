@@ -18,7 +18,7 @@ However I recommend to install git,
 because it is easy to update files by the following command.  
 
     $ git pull
-[Download](https://github.com/leorge/QuickJava/blob/master/download)
+[Download](https://github.com/leorge/QuickJava/blob/master/Download)
 files from princeton university and build them.
 
     $ ./download
