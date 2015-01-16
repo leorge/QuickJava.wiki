@@ -40,6 +40,7 @@ Press Ctrl + Alt + F7 to return to GUI.
 [QuickX](http://algs4.cs.princeton.edu/23quicksort/QuickX.java.html)
 written by [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
 and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).  
+QuickLog2 is the fastest.
 The following result is gotten in my another C project.  
 
     $ for N in 2000000 4000000 8000000; do src/random.awk $N | Release/Sort -N $N -2; done
