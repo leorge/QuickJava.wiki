@@ -1,6 +1,6 @@
 I have inspected some algorithms in another
 [C project](https://github.com/leorge/qmisort).
-Column positions of the following results are adjusted.  
+Column positions of the following results are adjusted.
 Ignore processing time in microseconds,
 because functions generate several information to debug.
 
