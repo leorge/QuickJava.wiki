@@ -98,7 +98,7 @@ and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
-I don't expect on introsort,
+I can't expect introsort,
 because comparisons of heapsort is about double of quicksort.  
 
     $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
