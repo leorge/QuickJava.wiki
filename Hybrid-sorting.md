@@ -6,10 +6,10 @@ because functions generate several information to debug.
 
     $ N=8000000; src/random.awk $N | Debug/Sort -N $N -2mjV 1
     arguments : -N 8000000 -2mjV 1
-    qsort(3)       usec = 5236423  call = 0        compare = 173392655  copy = 0
-    qsort_log2()   usec = 5555967  call = 4990941  compare = 186628457  copy = 97972463
-    merge_sort()   usec = 6161658  call = 7999999  compare = 173392657  copy = 181392656
-    mi_isort()     usec = 7526718  call = 1048575  compare = 173024544  copy = 8000017
+    qsort(3)     usec = 5236423 call = 0       compare = 173392655 copy = 0
+    qsort_log2() usec = 5555967 call = 4990941 compare = 186628457 copy = 97972463
+    merge_sort() usec = 6161658 call = 7999999 compare = 173392657 copy = 181392656
+    mi_isort()   usec = 7526718 call = 1048575 compare = 173024544 copy = 8000017
 **qsort(3)** calls GNU C library.
 qsort(3) and
 [**merge_sort()**](https://github.com/leorge/qmisort/blob/master/merge_sort.c)
