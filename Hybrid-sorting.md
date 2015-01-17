@@ -31,7 +31,7 @@ and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).
 Thus, QuickMerge is a hybrid sorting of quicksort, merge sort and insertion sort.
 When depth of recursive call is reached to half (= log2(N) / 2),
 quicksort is switched to merge sort.
-Comparisons would be decreased from QuickLog2.  
+Comparisons may decrease more than QuickLog2.  
 
     if (depth == 0) {
         Comparable[] aux = new Comparable[N];
