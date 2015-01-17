@@ -99,7 +99,7 @@ Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
 I can't expect introsort,
-because comparisons of heapsort is roughly double of quicksort.  
+because comparisons of heapsort is roughly 2 times of quicksort.  
 
     $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
     arguments : -N 2000000 -HV 1
