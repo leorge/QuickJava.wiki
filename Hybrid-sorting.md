@@ -4,21 +4,7 @@ Column positions of the following results are adjusted.
 Ignore processing time in microseconds,
 because functions generate several information to debug.
 
-    $ for N in 2000000 4000000 8000000; do
-    >     src/random.awk $N | Debug/Sort -N $N -2mjV 1
-    > echo ""; done
-    arguments : -N 2000000 -2mjV 1
-    qsort(3)       usec = 1174709  call = 0        compare = 39348794   copy = 0
-    qsort_log2()   usec = 1255528  call = 1247714  compare = 42734338   copy = 22482945
-    merge_sort()   usec = 1417852  call = 1999999  compare = 39348794   copy = 41348793
-    mi_isort()     usec = 1583658  call = 262143   compare = 39255005   copy = 2000010
-
-    arguments : -N 4000000 -2mjV 1
-    qsort(3)       usec = 2508656  call = 0        compare = 82697953   copy = 0
-    qsort_log2()   usec = 2643495  call = 2494855  compare = 89194153   copy = 47002160
-    merge_sort()   usec = 2916962  call = 3999999  compare = 82697952   copy = 86697951
-    mi_isort()     usec = 3452127  call = 524287   compare = 82513033   copy = 4000016
-
+    $ N=8000000; src/random.awk $N | Debug/Sort -N $N -2mjV 1
     arguments : -N 8000000 -2mjV 1
     qsort(3)       usec = 5236423  call = 0        compare = 173392655  copy = 0
     qsort_log2()   usec = 5555967  call = 4990941  compare = 186628457  copy = 97972463
