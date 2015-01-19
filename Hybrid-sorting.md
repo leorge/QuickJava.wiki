@@ -20,11 +20,12 @@ and less than
 of quicksort.
 [**mi_isort()**](https://github.com/leorge/qmisort/blob/master/merge_insert.c)
 is a hybrid sorting of merge sort and insertion sort,
-and is the least comparisons.  
+and takes the least comparisons.  
 **QuickMerge** is a hybrid of
 [**QuickLog2**](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
 and
-[**MergeX**](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html).
+[**MergeX**](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html)
+written in Java.
 MergeX is a hybrid sorting of merge sort and insertion sort written by
 [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
 and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).
@@ -60,6 +61,7 @@ Compare them.
     QuickMerge sec. = 7.514
     QuickLog2 sec. = 7.212
 QuickMerge is not faster than QuickLog2.  
+
 **QuickInsert** is hybrid sorting of quicksort and insertion sort like **QuickX**.  
 
     if (N <= CUTOFF) {
