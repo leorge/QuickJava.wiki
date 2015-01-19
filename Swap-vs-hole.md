@@ -21,10 +21,10 @@ And watch continuous equal elements to exclude partitioning.
                     if (sign < 0) {
                         a[hole] = a[j];
                         hole = j;
-                        k = -1;		// reset
+                        k = -1;         // reset
                     }
-                    else if (sign > 0) k = -1;	// reset
-                    else if (k < 0) k = j;		// start equal element
+                    else if (sign > 0) k = -1;    // reset
+                    else if (k < 0) k = j;        // begin equal element
                 }
             }
         }
