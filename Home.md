@@ -10,7 +10,11 @@ Download this project first.
 
     $ git clone https://github.com/leorge/QuickJava
     $ cd QuickJava
-If you have not installed **git**,
+or  
+
+    $ svn co https://github.com/leorge/QuickJava
+    $ cd QuickJava/trunk
+If you have not installed **git** or **subversion**,
 click **<>** button on the right tab in this page,
 and click **Download ZIP** button.
 However, I recommend to install git,
