@@ -1,5 +1,6 @@
 Arrays.sort is a Java library,
-and evaluated by the following code.  
+and is evaluated by the following code
+like other Java applications in this project.  
 
     public static void main(String[] args) {
         String[] a = StdIn.readAllStrings();
