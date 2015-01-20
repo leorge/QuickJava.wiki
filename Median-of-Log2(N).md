@@ -4,6 +4,7 @@ The following code is a pivot choice in
 [QuickLog2.java](https://github.com/leorge/QuickJava/blob/master/QuickLog2.diff).  
 
     private static final int CUTOFF = 40;  // cutoff to middle pivot, must be >= 1
+    private static final double rand = StdRandom.uniform();	// [0, 1)
                     :
                     :
     if (N == 2) {
@@ -15,7 +16,7 @@ The following code is a pivot choice in
         int L = ((int)(Math.log(N) / Log2) - 1) | 1;    // odd(log2(N))
         int[] index = new int[L];
         int D = (int)(N / L);       // Block size (= Distance)
-        j = lo + StdRandom.uniform(D);    // randomize
+        j = lo + (int)(D * rand);
         for (i = 0; i < L; i++, j += D) index[i] = j;  // pickup
         sortIndex(a, index, 0, L - 1);
         j = index[L >> 1];          // middle index
