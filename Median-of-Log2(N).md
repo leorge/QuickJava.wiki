@@ -3,15 +3,12 @@ as a pivot while N is big.
 The following code is a pivot choice in
 [QuickLog2.java](https://github.com/leorge/QuickJava/blob/master/QuickLog2.diff).  
 
-    private static final int CUTOFF = 40;  // cutoff to middle pivot, must be >= 1
+    private static final int CUTOFF = 7;  // cutoff to middle pivot, must be >= 1
     private static final double rand = StdRandom.uniform();	// [0, 1)
                     :
                     :
-    if (N == 2) {
-        if (less(a[hi], a[lo])) exch(a, lo, hi);
-        return;
-    }
-    if (N <= CUTOFF) j = lo + (hi - lo) / 2;     // middle element
+    if (N <= CUTOFF) j = lo + ((hi - lo) >> 1);
+    else if (N <= 40) j = median3(a, lo, lo + N/2, hi); // QuickX.java uses 40 
     else {
         int L = ((int)(Math.log(N) / Log2) - 1) | 1;    // odd(log2(N))
         int[] index = new int[L];
