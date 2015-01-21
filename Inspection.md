@@ -131,6 +131,23 @@ QuickRnd and QuickHole **crashed!**
 QuickX **crashed** again!  
 There is a fatal defect in QuickRnd, QuickHole and QuickX.  
 Quick3way, QuickLog2 and Arrays.sort work correctly.  
+
+    $ ./compare Quick3way ArraysSort QuickLog2
+    N = 2000000
+    Quick3way sec. = 2.329
+    ArraysSort sec. = 1.852
+    QuickLog2 sec. = 1.528
+
+    N = 4000000
+    Quick3way sec. = 5.036
+    ArraysSort sec. = 3.968
+    QuickLog2 sec. = 3.378
+
+    N = 8000000
+    Quick3way sec. = 11.428
+    ArraysSort sec. = 8.605
+    QuickLog2 sec. = 7.16
+QuickLog2 is the fastest.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
