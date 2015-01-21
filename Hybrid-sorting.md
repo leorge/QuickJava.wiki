@@ -84,8 +84,8 @@ Compare them.
     QuickInsert sec. = 7.232
     QuickLog2 sec. = 7.252
     QuickInsert sec. = 1.677
-    QuickInsert and QuickLog2 is comparable.
-The following result is accurate measurement with
+QuickInsert and QuickLog2 is comparable.
+The following result is of accurate measurement with
 [esd](https://github.com/leorge/QuickJava/blob/master/esd)
 and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 
@@ -101,13 +101,15 @@ and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
-I can't expect introsort,
-because comparisons of heapsort is roughly 2 times of quicksort.  
 
-    $ N=2000000; src/random.awk $N | Debug/Sort -N $N -HV 1
-    arguments : -N 2000000 -HV 1
-    qsort(3)     usec = 1216465  call = 0         compare = 39349048  copy = 0
-    heap_sort()  usec = 2559825  call = 41096302  compare = 77586908  copy = 47882878
+I can't expect introsort,
+because copies and comparisons of heapsort are roughly 2 times of quicksort.  
+
+    arguments : -N 8000000 -2HV 1
+    qsort(3)     usec = 5898980  call = 0         compare = 173394581 copy = 0
+    qsort_log2() usec = 6185388  call = 4985456   compare = 186597094 copy = 97914338
+    heap_sort()  usec = 14765773 call = 180388365 compare = 342353416 copy = 207536670
+
 I failed to find an effective hybrid sorting in Java.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
