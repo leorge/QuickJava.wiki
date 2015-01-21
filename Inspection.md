@@ -130,6 +130,7 @@ QuickRnd and QuickHole **crashed!**
             at QuickX.sort(QuickX.java:92)
 QuickX **crashed** again!  
 There is a fatal defect in QuickRnd, QuickHole and QuickX.  
+Quick3way, QuickLog2 and Arrays.sort work correctly.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
