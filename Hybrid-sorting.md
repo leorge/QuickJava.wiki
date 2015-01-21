@@ -73,30 +73,31 @@ Compare them.
 
     $ ./compare QuickInsert QuickLog2
     N = 2000000
-    QuickInsert sec. = 1.677
-    QuickLog2 sec. = 1.532
+    QuickInsert sec. = 1.518
+    QuickLog2 sec. = 1.516
 
     N = 4000000
-    QuickInsert sec. = 3.333
-    QuickLog2 sec. = 3.333
+    QuickInsert sec. = 3.314
+    QuickLog2 sec. = 3.32
 
     N = 8000000
-    QuickInsert sec. = 7.07
-    QuickLog2 sec. = 7.095
-QuickInsert and QuickLog2 is comparable.
+    QuickInsert sec. = 7.232
+    QuickLog2 sec. = 7.252
+    QuickInsert sec. = 1.677
+    QuickInsert and QuickLog2 is comparable.
 The following result is accurate measurement with
 [esd](https://github.com/leorge/QuickJava/blob/master/esd)
 and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 
     $ ./esd QuickInsert QuickLog2
     QuickInsert
-    mean = 1.556	esd = 0.012	  1 %
-    mean = 3.397	esd = 0.040	  1 %
-    mean = 7.482	esd = 0.057	  1 %
+    mean = 1.527	esd = 0.021	  1 %
+    mean = 3.376	esd = 0.053	  2 %
+    mean = 7.193	esd = 0.224	  3 %
     QuickLog2
-    mean = 1.593	esd = 0.026	  2 %
-    mean = 3.463	esd = 0.023	  1 %
-    mean = 7.495	esd = 0.059	  1 %
+    mean = 1.452	esd = 0.020	  1 %
+    mean = 3.156	esd = 0.025	  1 %
+    mean = 6.923	esd = 0.057	  1 %
 Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
