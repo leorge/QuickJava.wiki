@@ -62,13 +62,15 @@ Compare them.
     QuickLog2 sec. = 7.212
 QuickMerge is not faster than QuickLog2.  
 
-**QuickInsert** is hybrid sorting of quicksort and insertion sort like **QuickX**.  
+**QuickInsert** is hybrid sorting of quicksort and insertion sort.  
 
     if (N <= CUTOFF) {
-        insertionSort(a, lo, hi);
+        insertionSort(a, lo, hi);    // sames as QuickX
         return;
     }
+The following code is in **QuickLog2** .  
 
+    if (N <= CUTOFF) j = lo + ((hi - lo) >> 1);  // middle element
 Compare them.  
 
     $ ./compare QuickInsert QuickLog2
@@ -101,6 +103,40 @@ and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
 Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
 The result means that the insertion sort has no effect.  
+When N<=8 comparison between elements,
+like "123456" and "123450",
+is heavier than while N is large,
+like "123456" and "654321",
+and median3() compare elements 2 or 3 times.  
+
+    private static int median3(Comparable[] a, int i, int j, int k) {
+        return (less(a[i], a[j]) ?
+            (less(a[j], a[k]) ? j : less(a[i], a[k]) ? k : i) :
+            (less(a[k], a[j]) ? j : less(a[k], a[i]) ? k : i));
+    }
+The following trace is when N=2 in another C language project.  
+
+    $ (echo 2; echo 1) | Debug/Sort -3V 4 | grep -e ^Start -e cmpstring -e swap
+    cmpstring(2, 1) --> 1
+    Start qsort_med3() : Quick sort : pivot is median of 3 elements with swaps. Nested loop.
+    cmpstring(2, 1) --> 1
+    cmpstring(1, 1) --> 0
+    cmpstring(1, 2) --> -1
+    swap(2, 1)
+    cmpstring(2, 1) --> 1
+    cmpstring(2, 1) --> 1
+    cmpstring(1, 1) --> 0
+I think median3() is unnecessary when N is small.  
+The following table is a histogram of number of elements passed to a recursive call.  
+
+    $ N=10000; src/random.awk $N | Debug/Sort -N $N -3V 2 | src/nmemb.awk 
+    log2(10000)=13  1     2     3    4    5    6    7   8   9   10  11  12  13	sum
+    qsort_med3()    2416  1522  898  489  249  135  58  36  16  10  5   1   2   5837
+Number of calls when N < 8(=2^3) is 2416+1522=3938.
+This is 2/3 of total calls(=5837).
+Therefore I choose a middle element as a pivot when N<=CUTOFF.
+CUTOFF is 8 to compare with QuickX.
+This choice is not slower than insertion sort.
 
 I can't expect introsort,
 because copies and comparisons of heapsort are roughly 2 times of quicksort.  
@@ -109,7 +145,6 @@ because copies and comparisons of heapsort are roughly 2 times of quicksort.
     qsort(3)     usec = 5898980  call = 0         compare = 173394581 copy = 0
     qsort_log2() usec = 6185388  call = 4985456   compare = 186597094 copy = 97914338
     heap_sort()  usec = 14765773 call = 180388365 compare = 342353416 copy = 207536670
-
 I failed to find an effective hybrid sorting in Java.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
