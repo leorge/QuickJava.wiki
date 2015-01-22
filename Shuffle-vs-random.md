@@ -1,5 +1,4 @@
-[Robert Sedgewick](http://www.cs.princeton.edu/~rs/)
-use shuffling in
+Shuffling is used in
 [quicksort](http://algs4.cs.princeton.edu/23quicksort/).
 However, I think
 [StdRandom](http://introcs.cs.princeton.edu/java/stdlib/StdRandom.java.html).shuffle
