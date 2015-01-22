@@ -25,7 +25,7 @@ And watch continuous equal elements to exclude partitioning.
                     }
                     // watch continuous equal elements
                     else if (sign > 0) k = -1;    // reset
-                    else if (k < 0) k = j;        // begin equal element
+                    else if (k < 0) k = j;        // begin equals
                 }
             }
         }
