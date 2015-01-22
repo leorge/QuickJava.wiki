@@ -3,7 +3,7 @@ as a pivot while N is big.
 The following code is a pivot choice in
 [QuickLog2.java](https://github.com/leorge/QuickJava/blob/master/QuickLog2.diff).  
 
-    private static final int CUTOFF = 7;  // cutoff to middle pivot, must be >= 1
+    private static final int CUTOFF = 8;  // cutoff to middle pivot, must be >= 1
     private static final double rand = StdRandom.uniform();	// [0, 1)
                     :
                     :
@@ -33,7 +33,7 @@ Compare QuickLog2 to QuickX.
     QuickX sec. = 7.79
     QuickLog2 sec. = 6.975
 QuickLog2 is faster than QuickX.  
-The following list is histogram of left/(left+right)
+The following table is histogram of left/(left+right)
 in elements gotten in C project.
 Left index is log2(n).  
 
