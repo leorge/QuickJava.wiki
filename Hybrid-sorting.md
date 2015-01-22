@@ -24,8 +24,7 @@ and takes the least comparisons.
 **QuickMerge** is a hybrid of
 [**QuickLog2**](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
 and
-[**MergeX**](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html)
-written in Java.
+[**MergeX**](http://algs4.cs.princeton.edu/22mergesort/MergeX.java.html).
 MergeX is a hybrid sorting of merge sort and insertion sort written by
 [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
 and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).
@@ -65,7 +64,7 @@ QuickMerge is not faster than QuickLog2.
 **QuickInsert** is hybrid sorting of quicksort and insertion sort.  
 
     if (N <= CUTOFF) {
-        insertionSort(a, lo, hi);    // sames as QuickX
+        insertionSort(a, lo, hi);    // sames to QuickX
         return;
     }
 The following code is in **QuickLog2** .  
