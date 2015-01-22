@@ -13,16 +13,17 @@ And watch continuous equal elements to exclude partitioning.
         j = hi - 1;
         int k = -1;	// to exclude continuous equl elements from partitioning
         for (int i = lo; i < hole; i++) {
-            if (a[i].compareTo(v) >= 0) {
+            if (a[i].compareTo(v) >= 0) {    // catch up equal elements
                 a[hole] = a[i];
                 hole = i;	// move a hole
                 for (; j > hole; j--) {	// asymmetric serach
                     int    sign = a[j].compareTo(v);
-                    if (sign < 0) {
+                    if (sign < 0) {     // leave equal elements
                         a[hole] = a[j];
                         hole = j;
                         k = -1;         // reset
                     }
+                    // watch continuous equal elements
                     else if (sign > 0) k = -1;    // reset
                     else if (k < 0) k = j;        // begin equal element
                 }
@@ -32,12 +33,21 @@ And watch continuous equal elements to exclude partitioning.
         sort(a, lo, hole - 1, depth);
         sort(a, (k < 0 ? hole : k) + 1, hi, depth);  // exclude continuous equal elements
     }
-Asymmetric search is to resolve few data problem.
-Search greater or equal element to catch up equal elements for zigzag data [n,1,n,1,...].
-If skip equal elements, zigzag data would be a worst case.
-Search less element to leave equal elements for the same data [n,n,n,...].
-If catch up equal element, every equal elements must be moved.
-Mutual complement of them prevent from a few data problem.  
+A few data problem is resolved by **asymmetric search**.
+Search less element and watch continuous equal element
+in inner loop
+for the same data [n,n,n,...].
+If catch up equal element,
+every equal elements must be moved.
+Search greater or equal element to catch up equal elements
+in outer loop
+for zigzag data [n,1,n,1,...].
+When n is chosen as a pivot,
+an element n searched forward in outer loop
+and an element 1 searched backward in inner loop
+is changed.
+If equal elements are skipped in outer loop,
+zigzag data would be a worst case.  
 Compare QuickHole to QuickRnd.  
 
     $ ./compare QuickRnd QuickHole
