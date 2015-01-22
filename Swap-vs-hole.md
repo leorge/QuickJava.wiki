@@ -25,7 +25,7 @@ And watch continuous equal elements to exclude partitioning.
                     }
                     // watch continuous equal elements
                     else if (sign > 0) k = -1;    // reset
-                    else if (k < 0) k = j;        // begin equals
+                    else if (k < 0) k = j;        // begin equal element
                 }
             }
         }
@@ -45,7 +45,7 @@ for zigzag data [n,1,n,1,...].
 When n is chosen as a pivot,
 an element n searched forward in outer loop
 and an element 1 searched backward in inner loop
-is changed.
+is exchanged.
 If equal elements are skipped in outer loop,
 zigzag data would be a worst case.  
 Compare QuickHole to QuickRnd.  
