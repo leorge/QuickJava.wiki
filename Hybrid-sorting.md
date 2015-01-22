@@ -136,10 +136,9 @@ Number of calls when N < 8(=2^3) is 2416+1522=3938.
 This is 2/3 of total calls(=5837).
 Therefore I choose a middle element as a pivot when N<=CUTOFF.
 CUTOFF is 8 to compare with QuickX.
-This choice is not slower than insertion sort.
 
 I can't expect introsort,
-because copies and comparisons of heapsort are roughly 2 times of quicksort.  
+because number of copies and comparisons of heapsort are roughly 2 times of quicksort.  
 
     arguments : -N 8000000 -2HV 1
     qsort(3)     usec = 5898980  call = 0         compare = 173394581 copy = 0
