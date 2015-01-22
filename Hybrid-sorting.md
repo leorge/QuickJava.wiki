@@ -61,7 +61,7 @@ Compare them.
     QuickLog2 sec. = 7.212
 QuickMerge is not faster than QuickLog2.  
 
-**QuickInsert** is hybrid sorting of quicksort and insertion sort.  
+**QuickInsert** is hybrid sorting of quicksort and insertion sort like QuickX.  
 
     if (N <= CUTOFF) {
         insertionSort(a, lo, hi);    // sames to QuickX
@@ -112,7 +112,7 @@ Furthermore, median3() compare elements 2 or 3 times.
             (less(a[j], a[k]) ? j : less(a[i], a[k]) ? k : i) :
             (less(a[k], a[j]) ? j : less(a[k], a[i]) ? k : i));
     }
-The following trace is when N=2 in another C language project.  
+The following trace is a case when N=2 in another C language project.  
 
     $ (echo 2; echo 1) | Debug/Sort -3V 4 | grep -e ^Start -e cmpstring -e swap
     cmpstring(2, 1) --> 1
