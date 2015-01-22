@@ -102,12 +102,11 @@ and [esd.awk](https://github.com/leorge/QuickJava/blob/master/esd.awk)
     mean = 6.923	esd = 0.057	  1 %
 Esd(**E**stimated **S**tandard **D**eviation) is `sqrt(sum((Xi - mean) ^ 2) / (N - 1))`.  
 % is `100 * esd / mean`.  
-The result means that the insertion sort has no effect.  
-When N<=8 comparison between elements,
-like "123456" and "123450",
-is heavier than while N is large,
-like "123456" and "654321",
-and median3() compare elements 2 or 3 times.  
+Insertion sort has no effect.  
+I think that median3() is expensive when N is small.
+Comparison between "123456" and "123450"
+is heavier than "123456" and "654321".
+Furthermore, median3() compare elements 2 or 3 times.  
 
     private static int median3(Comparable[] a, int i, int j, int k) {
         return (less(a[i], a[j]) ?
@@ -126,7 +125,7 @@ The following trace is when N=2 in another C language project.
     cmpstring(2, 1) --> 1
     cmpstring(2, 1) --> 1
     cmpstring(1, 1) --> 0
-I think median3() is unnecessary when N is small.  
+I think that 6 times of compstring for 2 elements is too many.  
 The following table is a histogram of number of elements passed to a recursive call.  
 
     $ N=10000; src/random.awk $N | Debug/Sort -N $N -3V 2 | src/nmemb.awk 
