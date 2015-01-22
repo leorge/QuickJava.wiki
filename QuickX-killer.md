@@ -14,7 +14,7 @@ The following code selects a pivot while N > 40.
         int ninther = median3(a, m1, m2, m3);
         exch(a, ninther, lo);
     }
-It chose a pivot from fixed position in an array.
+It chooses a pivot from fixed position in an array.
 Therefore, it is possible to make a worst data.  
 [KillerQuickX.pl](https://github.com/leorge/QuickJava/blob/master/KillQuickX.pl)
 put largest 4 elements n-3, n-2, n-1, n-4 at lo, lo+eps, hi-eps, hi in an array.
