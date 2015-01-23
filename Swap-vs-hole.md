@@ -1,6 +1,5 @@
 Conventional quicksort uses swaps to exchange 2 elements by 3 copies.
-However, I think it is a waste of time.
-I suggest to move greater or equal element and less element alternatively.
+I suggest to move greater or equal element and less element alternatively to decrease copies.
 Its behavior is like to positive hole in the electric current.
 And watch continuous equal elements to exclude partitioning.  
 
@@ -10,10 +9,10 @@ And watch continuous equal elements to exclude partitioning.
         Comparable v = a[j];    // Save a pivot
         a[j] = a[hi];	        // dig a hole in the last element
         int	hole = hi;
-        j = hi - 1;
-        int k = -1;	// to exclude continuous equl elements from partitioning
+        j = hi - 1;    // initialize for inner loop
+        int k = -1;    // to exclude continuous equl elements from partitioning
         for (int i = lo; i < hole; i++) {
-            if (a[i].compareTo(v) >= 0) {    // catch up equal elements
+            if (a[i].compareTo(v) >= 0) {    // pick up equal elements
                 a[hole] = a[i];
                 hole = i;	// move a hole
                 for (; j > hole; j--) {	// asymmetric serach
@@ -37,9 +36,9 @@ A few data problem is resolved by **asymmetric search**.
 Search less element and watch continuous equal element
 in inner loop
 for the same data [n,n,n,...].
-If catch up equal element,
+If pick up equal element,
 every equal elements must be moved.
-Search greater or equal element to catch up equal elements
+Search greater or equal element to pick up equal elements
 in outer loop
 for zigzag data [n,1,n,1,...].
 When n is chosen as a pivot,
