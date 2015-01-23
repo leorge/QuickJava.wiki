@@ -31,8 +31,8 @@ Ignore warnings.
     $ ./build
 Note that column positions of tables in my wiki pages are adjusted
 to prevent from horizontal scroll bar.  
-This project is based on my another project
-[qmisort](https://github.com/leorge/qmisort)
+This project is based on my another
+[project](https://github.com/leorge/qmisort)
 in C language.
 ***
 [First] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
