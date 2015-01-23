@@ -128,8 +128,8 @@ I think that 6 times of compstring for 2 elements is too many.
 The following table is a histogram of number of elements passed to a recursive call.  
 
     $ N=10000; src/random.awk $N | Debug/Sort -N $N -3V 2 | src/nmemb.awk 
-    log2(10000)=13  1     2     3    4    5    6    7   8   9   10  11  12  13	sum
-    qsort_med3()    2416  1522  898  489  249  135  58  36  16  10  5   1   2   5837
+    log2(10000)=13 1    2    3   4   5   6   7  8  9  10 11 12 13 sum
+    qsort_med3()   2416 1522 898 489 249 135 58 36 16 10 5  1  2  5837
 Number of calls when N < 8(=2^3) is 2416+1522=3938.
 This is 2/3 of total calls(=5837).
 Therefore I choose a middle element as a pivot when N<=CUTOFF.
