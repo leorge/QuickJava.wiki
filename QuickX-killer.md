@@ -42,7 +42,7 @@ and time complexity to O(N^2).
             at QuickX.sort(QuickX.java:92)
             at QuickX.sort(QuickX.java:92)
 **Crashed!**  
-Confirm line 92.  
+Confirm line 92 in QuickX.java.  
 
     $ nl -b a QuickX.java | grep 92
         92         sort(a, lo, j);
