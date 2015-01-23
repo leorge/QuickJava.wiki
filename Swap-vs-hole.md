@@ -36,7 +36,7 @@ A few data problem is resolved by **asymmetric search**.
 Search less element and watch continuous equal element
 in inner loop
 for the same data [n,n,n,...].
-If pick up equal element,
+If inner loop pick up equal element,
 every equal elements must be moved.
 Search greater or equal element to pick up equal elements
 in outer loop
@@ -44,7 +44,7 @@ for zigzag data [n,1,n,1,...].
 When n is chosen as a pivot,
 an element n searched forward in outer loop
 and an element 1 searched backward in inner loop
-is exchanged.
+are exchanged.
 If equal elements are skipped in outer loop,
 zigzag data would be a worst case.  
 Compare QuickHole to QuickRnd.  
