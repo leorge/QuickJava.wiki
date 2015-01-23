@@ -33,7 +33,7 @@ Inspect **sorted** data.
     ArraysSort sec. = 0.03
 Only Quick3way is slower than the baseline.
 However it is not so wrong.  
-Inspect sorted data in **reverse**.  
+Inspect sorted data in **reverse** order.  
 
     $ seq -w 0 999999 | sort -r > tmp$$
     $ for a in Quick3way QuickRnd QuickHole QuickLog2 QuickX ArraysSort; do
