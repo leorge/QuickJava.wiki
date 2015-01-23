@@ -29,6 +29,8 @@ Ignore warnings.
 [Build](https://github.com/leorge/QuickJava/blob/master/build) application programs.  
 
     $ ./build
+Note that column positions of tables in my wiki pages are adjusted
+to prevent from horizontal scroll bar.  
 This project is based on my another project
 [qmisort](https://github.com/leorge/qmisort)
 in C language.
