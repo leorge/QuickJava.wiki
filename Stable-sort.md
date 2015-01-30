@@ -1,1 +1,25 @@
-[**Writing now**]
+[**Writing now**]  
+There is a way to make any sorting algorithm to be stable.
+Make an array consist of index and body.
+Then sort it with body as a primary key,
+and with index as a secondary key.
+Finally, restore body to original array.  
+I have made IdxObject that doesn't sort with index.  
+
+    $ ./compare IdxObject MergeX ArraysSort
+    N = 2000000
+    IdxObject sec. = 2.821
+    MergeX sec. = 1.874
+    Arrays sec. = 1.94
+
+    N = 4000000
+    IdxObject sec. = 6.247
+    MergeX sec. = 4.133
+    Arrays sec. = 4.099
+
+    N = 8000000
+    IdxObject sec. = 13.498
+    MergeX sec. = 9.079
+    Arrays sec. = 9.009
+Indexing is expensive.
+Therefore this is a wrong way.
