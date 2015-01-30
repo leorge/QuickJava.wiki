@@ -1,10 +1,13 @@
 [**Writing now**]  
 There is a way to make any sorting algorithm to be stable.
-Make an array consist of index and body.
-Then sort it with body as a primary key,
-and with index as a secondary key.
-Finally, restore body to original array.  
-I have made IdxObject that doesn't sort with index.  
+Make an array consist of index and object to sort.
+Sort the whole array by object as a primary key with any sorting algorithm,
+Then sort continuous equal elements by index.
+Finally, restore objects to original array.  
+I have made
+[IdxObject](https://github.com/leorge/QuickJava/blob/master/IdxObject.java)
+to try indexing.
+This is not a stable sort.  
 
     $ ./compare IdxObject MergeX ArraysSort
     N = 2000000
@@ -22,4 +25,4 @@ I have made IdxObject that doesn't sort with index.
     MergeX sec. = 9.079
     Arrays sec. = 9.009
 IdxObject is more expensive than MergeX.
-Therefore this is a wrong way.
+Thus I get off this way.
