@@ -150,4 +150,5 @@ Quick3way, QuickLog2 and Arrays.sort work correctly.
 QuickLog2 is the fastest.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)
+[Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)  
+[Next] : [Stable sort](https://github.com/leorge/QuickJava/wiki/Stable-sort)
