@@ -25,4 +25,8 @@ This is not a stable sort.
     MergeX sec. = 9.079
     Arrays sec. = 9.009
 IdxObject is more expensive than MergeX.
-Thus I get off this way.
+Thus I get off this way.  
+***
+[Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
+[Prev] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
+[Next] : 
