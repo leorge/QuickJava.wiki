@@ -21,5 +21,5 @@ I have made IdxObject that doesn't sort with index.
     IdxObject sec. = 13.498
     MergeX sec. = 9.079
     Arrays sec. = 9.009
-Indexing is expensive.
+IdxObject is more expensive than MergeX.
 Therefore this is a wrong way.
