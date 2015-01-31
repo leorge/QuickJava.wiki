@@ -28,4 +28,5 @@ IdxObject is slower than MergeX.
 Thus I get off this way.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
+[Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)  
+[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
