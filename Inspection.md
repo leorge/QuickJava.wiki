@@ -151,5 +151,4 @@ Compare them.
 QuickLog2 is the fastest.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Arrays.sort](https://github.com/leorge/QuickJava/wiki/Arrays.sort)  
-[Next] : [Stable sort](https://github.com/leorge/QuickJava/wiki/Stable-sort)
+[Prev] : [Stable sort](https://github.com/leorge/QuickJava/wiki/Stable-sort)  
