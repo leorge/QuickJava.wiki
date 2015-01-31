@@ -38,4 +38,3 @@ in C language.
 ***
 [First] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
 [Last] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
-[Mail to] : qmisort@gmail.com
