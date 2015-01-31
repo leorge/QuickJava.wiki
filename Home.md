@@ -18,7 +18,7 @@ If you have not installed **git** or **subversion**,
 click **<>** button on the right tab in this page,
 and click **Download ZIP** button.
 However, I recommend to install git,
-because it is easy to update files by the following command.  
+because it is easy to update files by the following commands.  
 
     $ git pull
     $ ./build
@@ -30,8 +30,7 @@ Ignore warnings.
 [Build](https://github.com/leorge/QuickJava/blob/master/build) application programs.  
 
     $ ./build
-Note that column positions of tables in my wiki pages are adjusted
-to prevent from horizontal scroll bar.  
+Note that column positions of tables in my wiki pages are adjusted.  
 This project is based on my another
 [project](https://github.com/leorge/qmisort)
 in C language.
