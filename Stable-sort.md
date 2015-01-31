@@ -1,4 +1,3 @@
-[**Writing now**]  
 There is a way to make any sorting algorithm to be stable.
 Make an array consist of index and object to sort.
 Sort the whole array
@@ -29,5 +28,4 @@ IdxObject is slower than MergeX.
 Thus I get off this way.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
-[Prev] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)  
-[Next] : 
+[Prev] : [Inspection](https://github.com/leorge/QuickJava/wiki/Inspection)
