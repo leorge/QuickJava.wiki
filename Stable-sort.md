@@ -1,11 +1,12 @@
 There is a way to make any sorting algorithm to be stable.
 Make an array consist of index and object to sort.
-Sort the whole array with Arrays.sort().
-Then sort continuous equal elements by index.
+Sort the whole array.
+Then, sort continuous equal elements by index.
 Finally, restore objects to original array.  
 I have made
 [IdxObject](https://github.com/leorge/QuickJava/blob/master/IdxObject.java)
 to try indexing as a first step.
+I used QuickLog2.sort() as a sorting algorithm.
 This is not a stable sort.  
 
     $ ./compare IdxObject MergeX ArraysSort
