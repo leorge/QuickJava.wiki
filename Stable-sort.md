@@ -1,7 +1,6 @@
 There is a way to make any sorting algorithm to be stable.
 Make an array consist of index and object to sort.
-Sort the whole array
-by object as a primary key.
+Sort the whole array with Arrays.sort().
 Then sort continuous equal elements by index.
 Finally, restore objects to original array.  
 I have made
@@ -11,19 +10,19 @@ This is not a stable sort.
 
     $ ./compare IdxObject MergeX ArraysSort
     N = 2000000
-    IdxObject sec. = 2.821
-    MergeX sec. = 1.874
-    Arrays sec. = 1.94
-
+    IdxObject sec. = 2.412
+    MergeX sec. = 1.877
+    Arrays sec. = 1.963
+    
     N = 4000000
-    IdxObject sec. = 6.247
-    MergeX sec. = 4.133
-    Arrays sec. = 4.099
-
+    IdxObject sec. = 5.401
+    MergeX sec. = 4.211
+    Arrays sec. = 4.131
+    
     N = 8000000
-    IdxObject sec. = 13.498
-    MergeX sec. = 9.079
-    Arrays sec. = 9.009
+    IdxObject sec. = 12.225
+    MergeX sec. = 9.085
+    Arrays sec. = 8.817
 IdxObject is slower than MergeX.
 Thus I get off this way.  
 ***
