@@ -43,8 +43,9 @@ Press Ctrl + Alt + F7 to return to GUI.
 written by [Robert Sedgewick](http://www.cs.princeton.edu/~rs)
 and [Kevin Wayne](http://www.cs.princeton.edu/~wayne).
 [**QuickLog2**](https://github.com/leorge/QuickJava/wiki/Median-of-Log2(N))
-is the fastest.  
-
+is the fastest.
+However, Arrays.sort() is a stable sort.
+Quicksort is not stable.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)  
