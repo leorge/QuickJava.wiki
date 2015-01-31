@@ -2,7 +2,6 @@
 There is a way to make any sorting algorithm to be stable.
 Make an array consist of index and object to sort.
 Sort the whole array
-with any sorting algorithm
 by object as a primary key.
 Then sort continuous equal elements by index.
 Finally, restore objects to original array.  
