@@ -42,8 +42,8 @@ Search greater or equal element to pick up equal elements
 in outer loop
 for zigzag data [n,1,n,1,...].
 When n is chosen as a pivot,
-an element n searched forward in outer loop
-and an element 1 searched backward in inner loop
+an element **n** searched in outer loop
+and an element **1** searched in inner loop
 are exchanged.
 If equal elements are skipped in outer loop,
 zigzag data would be a worst case.  
@@ -51,16 +51,16 @@ Compare QuickHole to QuickRnd.
 
     $ ./compare QuickRnd QuickHole
     N = 2000000
-    QuickRnd sec. = 1.095
-    QuickHole sec. = 1.005
-
+    QuickRnd sec. = 1.979
+    QuickHole sec. = 1.743
+    
     N = 4000000
-    QuickRnd sec. = 2.607
-    QuickHole sec. = 2.317
-
+    QuickRnd sec. = 4.335
+    QuickHole sec. = 3.958
+    
     N = 8000000
-    QuickRnd sec. = 7.079
-    QuickHole sec. = 6.509
+    QuickRnd sec. = 10.009
+    QuickHole sec. = 8.808
 QuickHole is faster than QuickRnd.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
