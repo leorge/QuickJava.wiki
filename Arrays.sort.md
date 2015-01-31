@@ -49,4 +49,4 @@ Quicksort is not stable.
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
 [Prev] : [Hybrid sorting](https://github.com/leorge/QuickJava/wiki/Hybrid-sorting)  
-[Next] : [Inspection](https://github.com/leorge/QuickJava/wiki/inspection)
+[Next] : [Stable sort](https://github.com/leorge/QuickJava/wiki/Stable-sort)
