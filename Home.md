@@ -36,4 +36,3 @@ This project is based on my another
 in C language.
 ***
 [First] : [Shuffle vs random](https://github.com/leorge/QuickJava/wiki/Shuffle-vs-random)  
-[Last] : [Stable sort](https://github.com/leorge/QuickJava/wiki/Stable-sort)  
