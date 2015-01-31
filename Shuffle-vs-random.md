@@ -21,16 +21,16 @@ Compare QuickRnd to Quick3way with a shell script
 
     $ ./compare Quick3way QuickRnd
     N = 2000000
-    Quick3way sec. = 4.309
-    QuickRnd sec. = 2.604
-
+    Quick3way sec. = 2.409
+    QuickRnd sec. = 1.819
+    
     N = 4000000
-    Quick3way sec. = 8.536
-    QuickRnd sec. = 7.318
-
+    Quick3way sec. = 5.28
+    QuickRnd sec. = 4.299
+    
     N = 8000000
-    Quick3way sec. = 22.988
-    QuickRnd sec. = 13.26
+    Quick3way sec. = 12.868
+    QuickRnd sec. = 9.559
 QuickRnd is faster than Quick3way.  
 ***
 [Up] : [Home](https://github.com/leorge/QuickJava/wiki)  
