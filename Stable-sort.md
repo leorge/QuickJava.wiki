@@ -6,7 +6,7 @@ Finally, restore objects to original array.
 I have made
 [IdxObject](https://github.com/leorge/QuickJava/blob/master/IdxObject.java)
 to try indexing as a first step.
-I used QuickLog2.sort() as a sorting algorithm.
+It used QuickLog2.sort() as a sorting algorithm.
 This is not a stable sort.  
 
     $ ./compare IdxObject MergeX ArraysSort
