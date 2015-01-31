@@ -5,9 +5,9 @@ Then, sort continuous equal elements by index.
 Finally, restore objects to original array.  
 I have made
 [IdxObject](https://github.com/leorge/QuickJava/blob/master/IdxObject.java)
-to try indexing as a first step.
-It used QuickLog2.sort() as a sorting algorithm.
-This is not a stable sort.  
+to try indexing as a first step
+that uses QuickLog2.sort(),
+and that is not a stable sort.  
 
     $ ./compare IdxObject MergeX ArraysSort
     N = 2000000
