@@ -46,7 +46,7 @@ an element **n** searched in outer loop
 and an element **1** searched in inner loop
 are exchanged.
 If equal elements are skipped in outer loop,
-zigzag data would be a worst case.  
+zigzag data is a worst case.  
 Compare QuickHole to QuickRnd.  
 
     $ ./compare QuickRnd QuickHole
