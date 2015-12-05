@@ -1,6 +1,6 @@
 Welcome to the QuickJava wiki!
 
-I have created this
+I created this
 [project](https://github.com/leorge/QuickJava)
 to improve [quicksort](http://algs4.cs.princeton.edu/23quicksort/)
 written in java 
